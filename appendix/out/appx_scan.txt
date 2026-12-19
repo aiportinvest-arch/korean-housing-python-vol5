@@ -1,0 +1,110 @@
+== engine9
+engine9/bfix9.py                              92
+engine9/compare_runs.py                       44
+engine9/core9.py                             189
+engine9/core9b.py                            120
+engine9/data9.py                             180
+engine9/data9b.py                            116
+engine9/data9c.py                             97
+engine9/data9d.py                             74
+engine9/data9e.py                             34
+engine9/fetch9.py                             42
+engine9/fetch9c.py                            54
+engine9/fetch9e.py                            47
+engine9/q1a.py                               216
+engine9/q1b_i.py                             157
+engine9/q1b_ib.py                            274
+engine9/q1b_ii.py                            312
+engine9/q1b_ii2.py                           216
+engine9/q1b_la.py                             78
+engine9/q_en1.py                             287
+engine9/q_en2.py                             159
+engine9/q_es1.py                             262
+engine9/q_v2.py                              227
+engine9/run9.py                              317
+engine9/run9b.py                             239
+engine9/run9b2.py                            270
+engine9/run9c.py                             320
+engine9/run9c2.py                            265
+engine9/run_en1.py                           280
+engine9/run_en2.py                           283
+engine9/run_es1.py                           215
+engine9/run_v2.py                            339
+engine9/seal9.py                              54
+engine9/seal9b.py                             52
+engine9/summarize9b.py                       115
+engine9/test_pool_error.py                    16
+== engine8 (인용한 둘)
+engine8/core8.py                             200
+engine8/ce8.py                               393
+== site
+build_housinglab.py                          321
+build_housing_site.py                        263
+data_housinglab/tools/build_cells.py         130
+data_housinglab/tools/build_finds.py          31
+data_housinglab/tools/build_ledger.py         43
+data_housinglab/tools/build_loans_rent.py     13
+data_housinglab/tools/build_manifest_check.py    14
+data_housinglab/tools/build_regions.py        81
+data_housinglab/tools/build_regions_intl.py    24
+data_housinglab/tools/build_tables.py         34
+data_housinglab/tools/parse_book9.py          59
+data_housinglab/tools/review_ledger.py         7
+src_housinglab/cells_panes.py                195
+src_housinglab/hl_cells.js                    50
+src_housinglab/hl.js                          62
+src_housinglab/legal_footer.py                64
+== 정의만 있는 함수(이름이 정의 줄 밖에서 안 보임)
+book9_realestate/engine9/q_en1.py:121  u2_cols
+book9_realestate/engine9/summarize9b.py:30  _pct
+book9_web/build_housing_site.py:73  toc
+== 자료·결과
+frozen csv 24 | results9_gcp json 5071
+== try 스크립트
+ch01_real.py             61  out   28  """1장 실제 엔진 — core9(봉인 판정기)를 읽기 전용으로 불러 시드 대
+ch01_site.py             61  out   42  """1장 사이트 — '① 한눈에' 탭의 숫자(79칸, 악화 4 / 개선 1)와
+ch01_try.py              83  out   11  """1장 직접 해 볼 것 — 정상 부트스트랩 + 가족 max-T 판정을 처음부
+ch02_null.py             54  out   13  """2장 판정 방법 시험 — C01 가족의 T2a(열 정렬)·T2n(근접 귀무
+ch02_real.py             71  out   27  """2장 실제 자료 — 동결 패널 kr_m(2001-01~2026-07)로 서
+ch02_try.py              53  out    9  """2장 직접 해 볼 것 — make_c01 의 통계량(기하 실질 연 수익 차
+ch03_cal.py              51  out   12  """3장 보정 임계값 — C02 중간/중간 가족의 c_cal 을 열 정렬 생성
+ch03_real.py             76  out   27  """3장 실제 자료 — 동결 패널 kr_1bi 로 임대수익률 수준, 총수익 분
+ch03_try.py              53  out   19  """3장 직접 해 볼 것 — q1b_i.add_on 의 식(RY·k − 유지 
+ch04_ledger_tests.py     52  out   13  """4장: 원장 커널 q1b_ii.windows/_win 을 닫힌 해가 있는 
+ch04_real.py             69  out   38  """4장 실제 자료: q1b_ii 원장 커널(_win)을 읽기 전용으로 불러 
+ch04_try.py              79  out   11  """4장 직접 해 볼 것(합성 자료, numpy 만). 원 엔진을 부르지 않는
+ch05_phi_ledger.py       43  out   15  """5장: φ 가정이 서술에서 끝나지 않고 원장(4·6장)으로 스미는 정도. 
+ch05_real.py             58  out   38  """5장 실제 자료: q1a.c04_describe 와 core9.phi_ha
+ch05_try.py              63  out   16  """5장 직접 해 볼 것(합성 자료, numpy 만). core9.phi_ha
+ch06_real.py             65  out   39  """6장 실제 자료: q1b_ii2.breakeven2(v2 원장 _win2)
+ch06_tax.py              49  out   23  """6장: v1(q1b_ii) 과 v2(q1b_ii2) 세금 함수를 같은 입력
+ch06_try.py              68  out   12  """6장 직접 해 볼 것(합성 자료, numpy 만). 원 엔진을 부르지 않는
+ch07_cover.py            37  out    9  ch07_cover.py — 7장 실제 자료: 후회 상한(regret_bound
+ch07_real.py             61  out   24  ch07_real.py — 7장 실제 자료: q1b_i.make_c06(CEFa
+ch07_try.py              88  out   18  ch07_try.py — 7장 직접 해 볼 것 (합성 자료).
+ch08_infl.py             49  out   15  ch08_infl.py — 8장 실제 자료(2): q1b_ib.make_c08 
+ch08_real.py             44  out   19  ch08_real.py — 8장 실제 자료(1): q1a.EVENTS 의 한국 
+ch08_try.py              54  out    7  ch08_try.py — 8장 직접 해 볼 것 (합성 자료, numpy·pand
+ch09_real.py             48  out   20  ch09_real.py — 9장 실제 자료: q1b_ib.make_c09(HHF
+ch09_try.py              50  out   24  ch09_try.py — 9장 직접 해 볼 것 (합성 자료 + 손산수).
+ch10_cov.py              42  out    9  """10장 실제 자료: '손실이 작다'를 싣기 전에 하는 포함률 점검(cov0
+ch10_events.py           99  out   23  """10장 실제 자료: _sim 을 순수 파이썬으로 다시 써서 (1) numb
+ch10_real.py             61  out   27  """10장 실제 자료: q1b_ib.IlliqFam(C10)을 읽기 전용으로 
+ch10_try.py              88  out   25  """10장 직접 해 볼 것(합성 자료): _fall·_sim 의 규칙을 긴 가
+ch11_long.py             41  out   17  """11장 실제 자료: 경계 시험의 '모집단 값'을 긴 경로 두 개로 구했을 
+ch11_real.py             55  out   25  """11장 실제 자료: q1b_ii 의 K1 가족(전세 끼고 사기 − 대출 없
+ch11_trace.py            80  out   22  """11장 실제 자료: _win 의 mode 1(전세 끼고 사기)과 mode 
+ch11_try.py              60  out   13  """11장 직접 해 볼 것(합성 자료): mode 1(전세 끼고 사기)의 '2
+ch12_real.py             87  out   36  12장 실제 실행: 사이트 자료 도구(build_tables·build_loan
+ch12_try.py              48  out   27  12장 직접 해 볼 것: 보증금 스트레스 산수(가상 수치)와 표 12-1 건당 
+ch13_real.py             62  out   22  """13장 실제 자료 — 엔진 q1a.make_k3 · core9.Family
+ch13_regions.py          76  out   29  """13장 지도 값 — 사이트 도구 build_regions.py 의 한국 부
+ch13_try.py              73  out   19  """13장 직접 해 볼 것 — K3 통계(걷어 낸 변동성의 상대 감소)를 합성
+ch14_decomp.py           85  out   14  """14장 분해 — q1b_ii2._win2(무대출 월세 원장, 세제 v2)를
+ch14_real.py             67  out   35  """14장 실제 자료 — 엔진 q1b_ii·q1b_ii2 의 numba 세금 
+ch14_try.py              86  out   13  """14장 직접 해 볼 것 — q1b_ii(v1)·q1b_ii2(v2)의 세금
+ch15_real.py             74  out   25  15장 실제 실행: 사이트 빌드(build_housinglab.py)의 rule
+ch15_try.py              65  out   19  15장 직접 해 볼 것: 표 15-2(2026-10-01 기준 사실)를 산수로 
+ch16_real.py             86  out   32  16장 실제 실행: 원고 → raw → ledger → tables → cell
+ch16_seal.py             48  out   11  16장 실제 실행 2: ⑧ 사전 등록 탭의 '봉인 지문(앞 16자리)'을 엔진 
+ch16_try.py              72  out   23  16장 직접 해 볼 것: build_cells.py 의 칸 정규식·판정 규칙과 
