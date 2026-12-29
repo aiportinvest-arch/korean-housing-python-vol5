@@ -1,0 +1,34 @@
+[todo el periodo] 2001-01 a 2026-07, 307 meses, inflación 2.49% al año
+  Depto. capital      +2.32%
+  Depto. resto        +1.03%
+  Unifamiliar         -0.74%
+  KOSPI               +9.50%
+  KTB                 +2.17%
+  Depósitos           +0.63%
+
+[ventanas de 10 años] 188 ventanas; la primera acaba 2010-12, la última 2026-07
+  con pérdida (guardado); percentil 10 / 50 / 90
+  Depto. capital      23.9% ( 23.9%)  -1.1 / +0.7 / +2.4
+  Depto. resto        24.5% ( 24.5%)  -1.9 / +1.5 / +2.7
+  Unifamiliar         77.7% ( 77.7%)  -1.5 / -0.5 / +0.3
+  KOSPI                0.0% (  0.0%)  +1.9 / +3.8 / +11.0
+  KTB                 10.1% ( 10.1%)  +0.0 / +3.6 / +4.5
+  Depósitos           12.2% ( 12.2%)  -0.0 / +0.8 / +1.1
+
+[veredicto C01] c = 2.6353 (guardado 2.6353), códigos iguales True
+  celda                  d     s   familia (c)     una celda (1.96)
+  Capital-KOSPI      -7.17  4.75 [ -19.7,  +5.3] [ -16.5,  +2.1]
+  Capital-KTB        +0.15  2.17 [  -5.6,  +5.9] [  -4.1,  +4.4]
+  Capital-Depósito   +1.70  1.75 [  -2.9,  +6.3] [  -1.7,  +5.1]
+  No cap.-KOSPI      -8.46  4.87 [ -21.3,  +4.4] [ -18.0,  +1.1]
+  No cap.-KTB        -1.13  1.44 [  -4.9,  +2.7] [  -4.0,  +1.7]
+  No cap.-Depósito   +0.41  1.23 [  -2.8,  +3.7] [  -2.0,  +2.8]
+  Unifam.-KOSPI     -10.24  4.98 [ -23.4,  +2.9] [ -20.0,  -0.5]
+  Unifam.-KTB        -2.91  1.32 [  -6.4,  +0.6] [  -5.5,  -0.3]
+  Unifam.-Depósito   -1.37  0.48 [  -2.6,  -0.1] [  -2.3,  -0.4]
+  Unifam.-Depósito: extremo superior -0.10 > vara -0.50 -> uncertain_below_yard
+  |d| - c*s = +0.10 pp (se necesita 0.50)
+[sensibilidad de bloque L=6] c = 2.610, Capital-KOSPI [-20.4, +6.1], celdas con otro código []
+[sensibilidad de bloque L=24] c = 2.673, Capital-KOSPI [-18.5, +4.1], celdas con otro código []
+
+[libro de resultados, tabla 2-1] 9 celdas; distintas del motor (una cifra decimal): 0

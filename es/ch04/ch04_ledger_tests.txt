@@ -1,0 +1,13 @@
+ventanas 180 (n 300 - H 120), máx. |TIRM| 0.0e+00
+(2) alza constante             núcleo +0.0490702075  a mano +0.0490702075  dif. 0.0e+00
+(3) tasa 0, LTV 60%            núcleo +0.0730639943  a mano +0.0730639931  dif. 1.2e-09
+(4) costo único de compraventa núcleo -0.0029808447  a mano -0.0029808447  dif. 0.0e+00
+(5) depósito fijo: TIRM        0.0e+00
+(6) 100 mill. al 4%, 30 años: primer pago KRW 477,415, capital KRW 144,082
+(7) KRW   600 mill.: adquisición 1.00%, tenencia (v1) KRW 285,750 = 0.048%
+(7) KRW   750 mill.: adquisición 2.00%, tenencia (v1) KRW 402,187 = 0.054%
+(7) KRW  1200 mill.: adquisición 3.00%, tenencia (v1) KRW 860,400 = 0.072%
+(7) KRW  2000 mill.: adquisición 3.00%, tenencia (v1) KRW 2,394,000 = 0.120%
+(8) alza 0.1%/mes: LTV 0/40/70% TIRM +0.22% / -1.11% / -2.78%
+(8) alza 0.4%/mes: LTV 0/40/70% TIRM +3.74% / +3.49% / +3.21%
+Todas las revisiones terminadas

@@ -1,0 +1,15 @@
+worlds R = 500, histories per world B = 999 (registered R=500, B=999)
+
+[T2a column aligned] theta_a = 3.995823e-04 (stored 3.995823e-04)
+  population d, range over nine cells [0.005000000000, 0.005000000000]
+  worlds with a false family label 52/500 = 0.104, CP95 [0.079, 0.134]
+  wrong direction 20, anomaly True  (83 s)
+  stored: 52/500 = 0.104, wrong direction 20, anomaly True
+
+[T2n near null] grid minimum of max|d|/yardstick = 0.0605, theta_n = 3.910531e-04
+  population d (pp): [-0.461, -0.491, -0.482, -0.47, -0.5, -0.491, -0.449, -0.479, -0.47]
+  worlds with a false family label 23/500 = 0.046, wrong direction 1  (75 s)
+  stored: 23/500 = 0.046, wrong direction 1
+
+Anomaly rule: more than 33 of 500 (core9.null_summary). T2a has 52 > 33 -> flagged,
+verdict kept (rule of bundle 1a)

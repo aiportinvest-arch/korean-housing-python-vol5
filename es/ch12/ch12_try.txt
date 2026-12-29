@@ -1,0 +1,31 @@
+(1) depósito 60% del patrimonio, 20% un año tarde: atado 12%
+    depósito 30%: tarde 10%/20%/50% -> 3% / 6% / 15%
+    depósito 60%: tarde 10%/20%/50% -> 6% / 12% / 30%
+    depósito 90%: tarde 10%/20%/50% -> 9% / 18% / 45%
+(2) Tabla 12-1: promedio por caso (100 millones de wones)
+    2023: accidentes 43,347 / 19,350 = 2.24 por caso
+          pagado por dueños 35,544, por caso cuenta no confirmada
+    2024: accidentes 44,896 / 20,941 = 2.14 por caso
+          pagado por dueños 39,948, por caso 2.15
+    2025: accidentes 12,446 / 6,677 = 1.86 por caso
+          pagado por dueños 17,935, por caso 1.97
+    pagado / accidentes del mismo año: 2023 0.82, 2024 0.89, 2025 1.44
+(3) sintético: se paga el 85% todos los años
+    2020: accidentes  5,000 pagado     1,488  razón del año 0.30
+    2021: accidentes  6,000 pagado     3,698  razón del año 0.62
+    2022: accidentes 12,000 pagado     6,715  razón del año 0.56
+    2023: accidentes 43,000 pagado    18,402  razón del año 0.43
+    2024: accidentes 45,000 pagado    31,875  razón del año 0.71
+    2025: accidentes 12,000 pagado    28,092  razón del año 2.34
+    -> la parte real siempre es 0.85, pero si los accidentes
+       caen, la razón del año pasa de 1 (como en 2025)
+(4) REIT 0%, precios +0%: utilizable en un año 5.00 (100% del patrimonio)
+(4) REIT 0%, precios -20%: utilizable en un año 4.40 (88% del patrimonio)
+(4) REIT 20%, precios +0%: utilizable en un año 5.00 (100% del patrimonio)
+(4) REIT 20%, precios -20%: utilizable en un año 4.30 (86% del patrimonio)
+(4) REIT 50%, precios +0%: utilizable en un año 5.00 (100% del patrimonio)
+(4) REIT 50%, precios -20%: utilizable en un año 4.16 (83% del patrimonio)
+(5) 20% del depósito  0 meses tarde: cuesta unos KRW 0
+(5) 20% del depósito  3 meses tarde: cuesta unos KRW 525,000
+(5) 20% del depósito  6 meses tarde: cuesta unos KRW 1,050,000
+(5) 20% del depósito 12 meses tarde: cuesta unos KRW 2,100,000

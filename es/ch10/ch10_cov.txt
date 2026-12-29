@@ -1,0 +1,9 @@
+pérdida poblacional (pp, media de 2 tray. largas): [0.00105 0.00273 0.00443 0.00141 0.00296 0.00453]
+brecha entre trayectorias / vara = 0.000536  (7 s)
+
+R=100, B=199: mundos cuya cota cubre todas las celdas 94/100 = 0.940
+  mundos sin cubrir por celda: {'d6-h0': 0, 'd6-h5': 0, 'd6-h10': 0, 'd12-h0': 1, 'd12-h5': 6, 'd12-h10': 4}
+  cota mediana entre mundos (pp): [0.0234 0.0253 0.0284 0.0116 0.0112 0.0151]
+  cota menor (pp): [0.00391 0.00425 0.0052  0.0013  0.00095 0.00167]
+guardado (R=500, B=999): cobertura 0.932, rango 95% de fallos [0.048, 0.094]
+transcurrido 19 s

@@ -1,0 +1,43 @@
+kr_1bii: 306 meses 2001-02 a 2026-07
+
+=== Departamentos de la región capital (K1_H_CAP_APT, q=61, vara 0.1)
+  185 ventanas (primera 2001-03, última 2016-07), razón jeonse 0.425~0.731
+  arrendar sin préstamo: MIRR real a 10 años
+    media -0.09%  desv. 1.34%  razón -0.071
+    10% inferior -1.59%  mínimo -2.87%
+  compra con jeonse: MIRR real a 10 años
+    media -1.83%  desv. 1.94%  razón -0.946
+    10% inferior -4.07%  mínimo -5.69%
+  renta neta cedida / depósito (al año): media 4.22%
+    (rango 2.80~6.46%); depósitos 3.11%, hipoteca 4.60%
+  d = brecha de razones -0.8754 (guardado -0.8754)
+  B=999: c=2.338 [-1.540, -0.211] -> worsen
+  guardado (B=999): c=2.338 [-1.540, -0.211] -> worsen
+  [base] ventanas 185, con pérdida 0, bajó el depósito 0
+    devuelto/capital propio: mediana 0.000, 90% 0.000, máx 0.000
+    sobre 10/25/50% de la reserva 0/0/0, MIRR 10% inferior -1.59%
+  [H_CAP_APT-gap] ventanas 185, con pérdida 0, bajó el depósito 115
+    devuelto/capital propio: mediana 0.026, 90% 0.397, máx 0.635
+    sobre 10/25/50% de la reserva 53/30/13, MIRR 10% inferior -4.07%
+  flags iguales al ledger_report guardado: True
+
+=== Departamentos del resto del país (K1_H_NONCAP_APT, q=61, vara 0.1)
+  185 ventanas (primera 2001-03, última 2016-07), razón jeonse 0.656~0.827
+  arrendar sin préstamo: MIRR real a 10 años
+    media +0.72%  desv. 1.93%  razón +0.372
+    10% inferior -2.52%  mínimo -3.10%
+  compra con jeonse: MIRR real a 10 años
+    media -1.61%  desv. 3.69%  razón -0.437
+    10% inferior -7.60%  mínimo -8.49%
+  renta neta cedida / depósito (al año): media 4.26%
+    (rango 3.11~5.39%); depósitos 3.11%, hipoteca 4.60%
+  d = brecha de razones -0.8086 (guardado -0.8086)
+  B=999: c=2.225 [-2.004, +0.387] -> uncertain_zero_in
+  guardado (B=999): c=2.225 [-2.004, +0.387] -> uncertain_zero_in
+  [base] ventanas 185, con pérdida 0, bajó el depósito 0
+    devuelto/capital propio: mediana 0.000, 90% 0.000, máx 0.000
+    sobre 10/25/50% de la reserva 0/0/0, MIRR 10% inferior -2.52%
+  [H_NONCAP_APT-gap] ventanas 185, con pérdida 0, bajó el depósito 107
+    devuelto/capital propio: mediana 0.060, 90% 0.339, máx 0.461
+    sobre 10/25/50% de la reserva 70/25/0, MIRR 10% inferior -7.60%
+  flags iguales al ledger_report guardado: True

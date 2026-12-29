@@ -1,0 +1,9 @@
+Real geométrico anual: acciones +9.72%, casas +2.02% -> diferencia d = -7.70 pp
+Real aritmético anual: acciones +12.28%, casas +2.01%  (el activo volátil se infla más)
+s del bootstrap = 4.71 pp, intervalo de una celda (1.96) [-16.94, +1.54]
+En una familia de nueve celdas (c del motor = 2.635) [-20.12, +4.72]
+Ventanas de 10 años = 188 (= 307 - 120 + 1)
+  Casas: con pérdida 0%, percentil 10 +1.0%, mediana +2.0%, percentil 90 +3.2%
+  Acciones: con pérdida 1%, percentil 10 +2.9%, mediana +7.8%, percentil 90 +12.9%
+Meses en común entre dos ventanas vecinas = 0.992 -> las 188 ventanas no son independientes
+Tramos de 10 años independientes: máximo 2

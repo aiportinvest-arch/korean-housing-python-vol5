@@ -1,0 +1,18 @@
+bundle    site hash = record hash, recomputed; files unchanged
+1a        fd09af4ec09ec833 fd09af4ec09ec833 True
+          sealed 2026-10-13T09:22:10Z  files 15/15 same
+1b-la     52f472eca3ecc641 52f472eca3ecc641 True
+          sealed 2026-10-13T09:22:10Z  files 15/15 same
+1b-i-a    c32deb929fb476d6 c32deb929fb476d6 True
+          sealed 2026-10-13T12:44:07Z  files 19/19 same
+1b-i-b    03e6f47a9c6ffabe 03e6f47a9c6ffabe True
+          sealed 2026-10-13T13:56:30Z  files 21/21 same
+1b-ii     9eb2d3cc1bead423 9eb2d3cc1bead423 True
+          sealed 2026-10-13T13:56:31Z  files 22/22 same
+1b-ii v2  bea496042c19113c bea496042c19113c True
+          sealed 2026-10-13T20:46:37Z  files 22/22 same
+bfix      709966419b64fed7 709966419b64fed7 True
+          sealed 2026-10-13T21:37:17Z  files 14/14 same
+correction cards:
+  seal 709966419b64fed7  sealed 2026-10-13 21:37:17 UTC
+  seal bea496042c19113c  sealed 2026-10-13 20:46:37 UTC

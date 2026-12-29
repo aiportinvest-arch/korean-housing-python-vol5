@@ -1,0 +1,38 @@
+kr_1bii: 306 meses 2001-02 a 2026-07
+sin suavizar 305 meses, columna de margen = 0.0, ventanas de 10 años = 185
+
+celda           media    desv.   media/desv.  10% peor   bajo agua
+sin préstamo  -0.09    1.34     -0.071      -1.59   0
+ltv40-var     -0.93    1.71     -0.545      -2.98   0
+ltv40-fix     -1.30    1.79     -0.725      -3.80   0
+ltv60-var     -1.56    2.02     -0.774      -4.04   0
+ltv60-fix     -2.19    2.21     -0.992      -5.45   0
+ltv70-var     -1.96    2.22     -0.883      -4.75   0
+ltv70-fix     -2.75    2.50     -1.101      -6.55   0
+
+estimación d: [-0.474, -0.6548, -0.7034, -0.9211, -0.8124, -1.0306]
+d guardado  : [-0.474, -0.6548, -0.7034, -0.9211, -0.8124, -1.0306]  máx. dif. 2.220446049250313e-16
+c_cal calibrado (guardado, 500 peores mundos) = 1.3728
+
+B = 399  [primera corrida (B_MAIN 1999 // 5)]  3.0 s
+  c_boot = 2.6547 (guardado 2.6547),  c_used = 2.6547
+  ltv40-var  d -0.474  s 0.154  [-0.884, -0.064]  bajo   (guardado bajo)
+  ltv40-fix  d -0.655  s 0.237  [-1.283, -0.027]  bajo   (guardado bajo)
+  ltv60-var  d -0.703  s 0.227  [-1.306, -0.101]  peor   (guardado peor)
+  ltv60-fix  d -0.921  s 0.336  [-1.814, -0.028]  bajo   (guardado bajo)
+  ltv70-var  d -0.812  s 0.263  [-1.512, -0.113]  peor   (guardado peor)
+  ltv70-fix  d -1.031  s 0.382  [-2.046, -0.015]  bajo   (guardado bajo)
+
+B = 999  [bfix (B9_BMAIN=4999 -> 4999 // 5)]  6.5 s
+  c_boot = 2.8589 (guardado 2.8589),  c_used = 2.8589
+  ltv40-var  d -0.474  s 0.158  [-0.926, -0.022]  bajo   (guardado bajo)
+  ltv40-fix  d -0.655  s 0.212  [-1.261, -0.048]  bajo   (guardado bajo)
+  ltv60-var  d -0.703  s 0.232  [-1.367, -0.040]  bajo   (guardado bajo)
+  ltv60-fix  d -0.921  s 0.299  [-1.776, -0.067]  bajo   (guardado bajo)
+  ltv70-var  d -0.812  s 0.269  [-1.582, -0.043]  bajo   (guardado bajo)
+  ltv70-fix  d -1.031  s 0.340  [-2.003, -0.059]  bajo   (guardado bajo)
+
+phi fijo (phi = 0.7696): máx. dif. de d con la familia principal 2.7e-07
+  c_boot propio = 2.7804: etiquetas ['bajo', 'peor', 'peor', 'peor', 'peor', 'peor']
+  c principal = 2.8589 como piso: etiquetas ['incierto', 'peor', 'incierto', 'peor', 'incierto', 'peor']
+  orden de celdas: ['ltv40-var', 'ltv40-fix', 'ltv60-var', 'ltv60-fix', 'ltv70-var', 'ltv70-fix']

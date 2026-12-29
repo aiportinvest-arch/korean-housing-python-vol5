@@ -1,0 +1,27 @@
+sample 2001-01 to 2026-07, 307 months
+
+[1] K3 main verdict (B 1,999)
+  d = 0.428725  interval [0.3446, 0.5129]  c = 1.9694  improve
+  stored d = 0.428725  interval [0.3446, 0.5129]  improve
+  difference 0.0e+00 / 0.0e+00
+
+[2] de-smoothed annual volatility: H_CAP_APT 10.23%, H_NONCAP_APT 7.25%, H_DETACHED 2.38%
+  equal weight 5.84%, correlation 1 (mean) 6.62%
+  fall: actual 42.9%, correlation 1 35.3%, pure diversification 7.6%p
+  correlation, full period: [0.712 0.502 0.419]  stored [0.712 0.502 0.419]
+  correlation, down 74 months: [0.449 0.293 0.235]  stored [0.449 0.293 0.235]
+  before splice (to 2003-10), 33 months: fall 39.3%
+  after (from 2003-11), 273 months: fall 47.8%
+
+[3] boundary worlds: population d at the stored k
+    (two paths of 1.2 million months)
+  T0_0: k = 2.6298  population d = +0.00000 (target +0.00)
+    two-path gap/yardstick 0.0203 (stored 0.0203)  stored events 3/500
+  T1p_0: k = 2.2573  population d = +0.10000 (target +0.10)
+    two-path gap/yardstick 0.0174 (stored 0.0174)  stored events 26/500
+  T1m_0: k = 3.0003  population d = -0.10000 (target -0.10)
+    two-path gap/yardstick 0.0232 (stored 0.0232)  stored events 31/500
+
+[4] reduced null test T1p (R 60, B 199; original R 500, B 999)
+  worlds labelled 'shown' though |d| <= yardstick: 1/60 = 1.7%, CP95 [0.000, 0.089]
+  stored original run: 26/500 = 5.2%

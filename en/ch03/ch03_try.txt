@@ -1,0 +1,20 @@
+Annual add-on (%) = RY*k - upkeep - holding tax  (capital-region apartments)
+            cost  low  cost  mid  cost high
+rent low        +1.90      +0.30      -0.80
+rent mid        +2.30      +0.70      -0.40
+rent high       +3.50      +1.90      +0.80
+rent low, cost mid: monthly add-on 0.0250% -> total about 2.61% (price 88%)
+rent mid, cost mid: monthly add-on 0.0583% -> total about 3.02% (price 76%)
+rent high, cost mid: monthly add-on 0.1583% -> total about 4.26% (price 54%)
+
+[Table 3-0] owner-occupied +0.70 / let for monthly rent -0.51
+  (rent received 2.19) / let on jeonse -2.70
+  interest-free use of the jeonse deposit (deposit 60% of value x 3%) = +1.8
+
+[example] rent 24m + deposit income 3m = KRW 27m a year, 3.38% of price
+  after vacancy, management, upkeep, holding tax: KRW -4.21m (before interest)
+conversion rate 5.0% x jeonse ratio 60% = 3.00% of value
+conversion rate 5.5% x jeonse ratio 60% = 3.30% of value
+conversion rate 5.0% x jeonse ratio 70% = 3.50% of value
+
+Joined verdict examples: uncertain / worsen

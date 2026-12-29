@@ -1,0 +1,26 @@
+[seed 9, phi = 0.77] rebalance at once: CE = 2.993% a year
+  delay  6 mo, cut   0%: events 547, CE loss -0.0040 pp (yard 0.25)
+  delay  6 mo, cut   5%: events 547, CE loss +0.0092 pp (yard 0.25)
+  delay  6 mo, cut  10%: events 548, CE loss +0.0225 pp (yard 0.25)
+  delay 12 mo, cut   0%: events 451, CE loss -0.0065 pp (yard 0.25)
+  delay 12 mo, cut   5%: events 578, CE loss +0.0052 pp (yard 0.25)
+  delay 12 mo, cut  10%: events 578, CE loss +0.0164 pp (yard 0.25)
+
+20 other made-up paths (phi = 0.77): range of CE loss (pp)
+by case, and friction events
+  delay  6, cut   0%: min -0.0072  median -0.0009  max +0.0110
+  delay  6, cut   5%: min +0.0020  median +0.0105  max +0.0248
+  delay  6, cut  10%: min +0.0112  median +0.0229  max +0.0389
+  delay 12, cut   0%: min -0.0101  median -0.0039  max -0.0009
+  delay 12, cut   5%: min +0.0053  median +0.0071  max +0.0095
+  delay 12, cut  10%: min +0.0138  median +0.0189  max +0.0240
+  events (case 1, 12 start months): min 427  median 574  max 772
+
+phi = 0 (observed = true), same path:
+[seed 9, phi = 0.0] rebalance at once: CE = 2.993% a year
+  delay  6 mo, cut   0%: events 643, CE loss -0.0054 pp (yard 0.25)
+  delay  6 mo, cut   5%: events 644, CE loss +0.0114 pp (yard 0.25)
+  delay  6 mo, cut  10%: events 645, CE loss +0.0276 pp (yard 0.25)
+  delay 12 mo, cut   0%: events 553, CE loss -0.0086 pp (yard 0.25)
+  delay 12 mo, cut   5%: events 689, CE loss +0.0064 pp (yard 0.25)
+  delay 12 mo, cut  10%: events 689, CE loss +0.0209 pp (yard 0.25)

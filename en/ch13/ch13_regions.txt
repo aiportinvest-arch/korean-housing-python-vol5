@@ -1,0 +1,31 @@
+conversion-rate month 202606, Seoul districts 25, provinces 17
+
+[kr_sido_price] unit KRW 100 million, figure 1-2, largest difference from the site 0
+  top 3: Seoul 13.467, Gyeonggi 5.794, Sejong 5.305
+  low 3: Gangwon 1.884, South Jeolla 1.764, North Gyeongsang 1.68
+  median 2.881
+
+[kr_gu_price] unit KRW 100 million, figure 13-4, largest difference from the site 0
+  top 3: Gangnam 28.613, Seocho 28.519, Songpa 23.517
+  low 3: Gangbuk 6.317, Geumcheon 6.189, Dobong 6.041
+  median 10.825
+
+[kr_gu_growth] unit %, nominal 10 years, figure 13-5, largest difference from the site 0
+  top 3: Songpa 85.14, Seocho 66.38, Seongdong 65.87
+  low 3: Jungnang 13.53, Geumcheon 12.65, Dobong 8.49
+  median 31.12
+
+[kr_gu_jeonse] unit %, figure 13-6, largest difference from the site 0
+  top 3: Gangbuk 63.39, Jungnang 63.36, Guro 60.89
+  low 3: Yongsan 43.51, Gangnam 42.93, Songpa 41.93
+  median 54.83
+
+[kr_gu_conv] unit %, figure 13-7, largest difference from the site 0
+  top 3: Jung 5.26, Yongsan 5.22, Geumcheon 5.18
+  low 3: Guro 4.48, Jungnang 4.44, Gangseo 4.33
+  median 4.76
+
+[gross yield approx. = conversion rate x jeonse ratio]
+  low 3: Songpa 1.88%, Gangnam 2.04%, Yangcheon 2.17%
+  top 3: Jung 3.06%, Geumcheon 3.10%, Gangbuk 3.11%
+[correlation of district price and jeonse ratio] -0.88 (25 districts, descriptive)

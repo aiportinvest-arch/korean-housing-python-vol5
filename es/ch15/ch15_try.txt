@@ -1,0 +1,33 @@
+(1) saldo DC/IRP 10,000 -> activos de riesgo (con REIT y ETF REIT)
+    como máximo 7,000
+(1b) cuenta 10,000, de riesgo 7,500 = 75% -> sobre el tope
+    (exceso 500)
+(2) solo IRP 600 al año -> base 600, crédito 12% 72 / 15% 90
+(2) solo IRP 900 al año -> base 900, crédito 12% 108 / 15% 135
+(2) solo IRP 1,200 al año -> base 900, crédito 12% 108 / 15% 135
+(2b) ahorro 900 + IRP 0 -> base 600, crédito al 12% 72
+(2b) ahorro 600 + IRP 300 -> base 900, crédito al 12% 108
+(2b) ahorro 300 + IRP 600 -> base 900, crédito al 12% 108
+(2c) aportar 2,000 entre las dos supera el límite de aportes
+    de 1,800 por 200
+(3) retirar 1,000 como pensión, menos de 70: impuesto 50.0 (5.0%)
+(3) retirar 1,000 como pensión, 70-79: impuesto 40.0 (4.0%)
+(3) retirar 1,000 como pensión, 80+: impuesto 30.0 (3.0%)
+(3) retirar 1,000 no como pensión: impuesto 165.0 (16.5%)
+(4) 1,000, solo un dividendo de 4% reinvertido 10 años: dentro 1,480
+    (antes de retirar), fuera 1,395 (supuesto 15.4% al dividendo)
+    -> dentro, al salir se aplica impuesto de pensión (5/4/3%)
+       o 16.5%; cuál depende del crédito fiscal
+    -> no incluye rendimiento ni riesgo de los REIT
+(5) compraventa:
+      su propia casa = rara
+      índice de precios = ninguna (es una vara)
+      REIT/ETF cotizado = diaria
+(5) riesgo:
+      su propia casa = una casa tal cual
+      índice de precios = promediado
+      REIT/ETF cotizado = se mueve con las acciones
+(5) cuenta:
+      su propia casa = no
+      índice de precios = no
+      REIT/ETF cotizado = sí (en el 70%)

@@ -1,0 +1,15 @@
+[check] reg 1: 185 windows, largest gap from engine windows2 0.0e+00
+[check] reg 2: 185 windows, largest gap from engine windows2 0.0e+00
+
+[split] non-capital apartment at KRW 1.2bn, mean real MIRR over 185
+        10-year windows (%)
+  only home: three taxes off 0.6175%, all on 0.3320% -> cost 0.285pp
+    one on:  holding 0.071, rental 0.080, gains 0.133
+    one off: holding 0.072, rental 0.081, gains 0.133
+    tax paid / price: holding 0.93%, rental 1.17%, gains 2.24%
+  second home: three taxes off 0.6175%, all on -0.8977% -> cost 1.515pp
+    one on:  holding 0.437, rental 0.544, gains 0.559
+    one off: holding 0.412, rental 0.519, gains 0.557
+    tax paid / price: holding 5.62%, rental 6.98%, gains 8.70%
+  gap d = -1.230pp = -(1.515 - 0.285) + gap with taxes off +0.0000
+  acquisition tax also off: only home 0.9092%, second home 0.9092%

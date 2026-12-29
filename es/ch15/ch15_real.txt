@@ -1,0 +1,26 @@
+(1) RULE_TABLES['ko'] = ['ko-b036', 'ko-b038', 'ko-b039', 'ko-b040', 'ko-b041']
+    HTML de rules_pane: 3428 caracteres, 5 cuadros <details>
+    cuadro 1: capítulo 14, 14-3 (5 filas, 2 columnas)
+    cuadro 2: capítulo 15, 15-1 (4 filas, 3 columnas)
+    cuadro 3: capítulo 15, 15-2 (5 filas, 3 columnas)
+    cuadro 4: capítulo 15, 15.2 (3 filas, 6 columnas)
+    cuadro 5: capítulo 15, 15.3 (3 filas, 4 columnas)
+    cuadros de cómo leer: 4
+(2) origen de las tablas elegidas
+    ko-b036: capítulo 14, 14-3, título, ban_hit=False
+    ko-b038: capítulo 15, 15-1, título, ban_hit=False
+    ko-b039: capítulo 15, 15-2, título, ban_hit=False
+    ko-b040: capítulo 15, sección 15.2, sin título, se usa el de la sección, ban_hit=False
+    ko-b041: capítulo 15, sección 15.3, sin título, se usa el de la sección, ban_hit=False
+    tablas coreanas con ban_hit activo (id, capítulo): [('ko-b002', 1)]
+(3) cómo trata table_html el texto de las celdas
+    <b>peor, demostrado</b> &lt;b&gt;etiqueta&lt;/b&gt; &amp; signo
+(4) mismos ids tras agregar una tabla al final del cap. 13
+    ko-b036: era cap.14 14-3  ->  ahora cap.14 14-1
+    ko-b038: era cap.15 15-1  ->  ahora cap.14 (tabla de veredictos)
+    ko-b039: era cap.15 15-2  ->  ahora cap.15 15-1
+    ko-b040: era cap.15 15.2  ->  ahora cap.15 15-2
+    ko-b041: era cap.15 15.3  ->  ahora cap.15 15.2
+(5) ids hallados otra vez con la clave (capítulo, número/sección):
+    ['ko-b037', 'ko-b039', 'ko-b040', 'ko-b041', 'ko-b042']
+    mismas celdas: True

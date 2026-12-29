@@ -1,0 +1,54 @@
+[panel] kr_1bi 2001-01 to 2026-07, 307 months
+  Capital-region apt
+    observed (2012-01 on) mean 3.38% -> low, mid, high 3.0, 3.4, 4.6
+    k = p10, p90 / median 0.8830, 1.3492 (meta 0.8830, 1.3492)
+    full-period mean 3.76% | 132 months before 2012 hold one value 4.27%
+    (2012-2014 mean 4.27%)
+  Non-capital apt
+    observed (2012-01 on) mean 4.28% -> low, mid, high 3.9, 4.3, 5.7
+    k = p10, p90 / median 0.9061, 1.3266 (meta 0.9061, 1.3266)
+    full-period mean 4.74% | 132 months before 2012 hold one value 5.36%
+    (2012-2014 mean 5.36%)
+  Detached house
+    observed (2012-01 on) mean 3.70% -> low, mid, high 3.2, 3.7, 4.2
+    k = p10, p90 / median 0.8755, 1.1236 (meta 0.8755, 1.1236)
+    full-period mean 3.89% | 132 months before 2012 hold one value 4.13%
+    (2012-2014 mean 4.13%)
+
+[split of total return] geometric real a year (mid cost)
+  Capital-region apt  price only +2.32%
+    total, rent low, mid, high +2.95, +3.41, +4.77 | price share at mid 68%
+  Non-capital apt     price only +1.03%
+    total, rent low, mid, high +2.65, +3.11, +4.71 | price share at mid 33%
+  Detached house      price only -0.74%
+    total, rent low, mid, high -0.05, +0.44, +0.92 | price share at mid -171%
+  KOSPI +9.50%
+
+[C02 main verdicts, B = 4,999] pp a year; cells = capital / non-capital / detached
+  rent L, cost L: c_boot 2.145  c_cal 2.204
+     -4.9 [-15.5, +5.7] |  -5.2 [-16.2, +5.8] |  -7.9 [-19.1, +3.3]
+  rent L, cost M: c_boot 2.146  c_cal 2.205
+     -6.5 [-17.2, +4.1] |  -6.8 [-17.9, +4.2] |  -9.5 [-20.8, +1.7]
+  rent L, cost H: c_boot 2.147  c_cal 2.206
+     -7.7 [-18.3, +3.0] |  -8.0 [-19.0, +3.1] | -10.6 [-21.8, +0.6]
+  rent M, cost L: c_boot 2.148  c_cal 2.210
+     -4.4 [-15.1, +6.2] |  -4.7 [-15.8, +6.3] |  -7.4 [-18.7, +3.8]
+  rent M, cost M: c_boot 2.147  c_cal 2.211
+     -6.1 [-16.8, +4.6] |  -6.4 [-17.4, +4.7] |  -9.1 [-20.3, +2.2]
+  rent M, cost H: c_boot 2.144  c_cal 2.211
+     -7.2 [-17.9, +3.4] |  -7.5 [-18.6, +3.5] | -10.2 [-21.4, +1.1]
+  rent H, cost L: c_boot 2.148  c_cal 2.212
+     -3.1 [-13.7, +7.6] |  -3.1 [-14.2, +8.0] |  -7.0 [-18.2, +4.3]
+  rent H, cost M: c_boot 2.148  c_cal 2.212
+     -4.7 [-15.4, +5.9] |  -4.8 [-15.9, +6.3] |  -8.6 [-19.8, +2.7]
+  rent H, cost H: c_boot 2.146  c_cal 2.212
+     -5.9 [-16.5, +4.8] |  -5.9 [-17.0, +5.2] |  -9.7 [-20.9, +1.6]
+  max difference of lo, hi from stored bfixr main.json 1.11e-16
+  code types over 27 cells ['uncertain_zero_in']
+
+[before the correction, B = 1,999, mid/mid] capital [-16.4, +4.2]
+  stored [-16.4, +4.2], c_boot 2.104, c_used 2.211, same codes True
+[seal 1b_i_a] 2026-10-13T12:44:07Z, 19 files, changed: none
+  bundle hash, first 16: c32deb929fb476d6 (recorded c32deb929fb476d6)
+[seal bfix] 2026-10-13T21:37:17Z, 14 files, changed: none
+  bundle hash, first 16: 709966419b64fed7 (recorded 709966419b64fed7)

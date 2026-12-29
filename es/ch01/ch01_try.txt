@@ -1,0 +1,11 @@
+Datos sintéticos, 307 meses, 3 celdas, vara 0.5 pp al año, 999 historias
+Estimaciones puntuales (anual): [0.0454, -0.0025, 0.0135]
+Valor crítico de familia c = 2.378  (aproximación normal para una celda: 1.96)
+  celda 0: intervalo [+0.0252, +0.0657]  etiqueta +1  código improve
+  celda 1: intervalo [-0.0225, +0.0174]  etiqueta +0  código uncertain_zero_in
+  celda 2: intervalo [-0.0085, +0.0354]  etiqueta +0  código uncertain_zero_in
+Longitud media de bloque (200 historias): 11.6 meses (ajuste L = 12)
+Mundos nulos 200 (B=299) con al menos una etiqueta falsa en la familia: 2 (1.0%)
+Regla del motor: más de 33 de 500 mundos (6.6%) es anomalía -> a esta escala 13.2 mundos
+Binomial(R=500, p=0.05): P(más de 33) = 0.045  (media 25)
+Binomial(R=200, p=0.05): P(más de 15) = 0.044  (media 10)

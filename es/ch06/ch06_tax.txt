@@ -1,0 +1,28 @@
+(1) deducción tenencia larga (%)   3 a   5 a   10 a  15 a  20 a
+   v1 (años x 8%, máx. 80%)          24    40    80    80    80
+   v2 tabla 1 (nunca habitada)        6    10    20    30    30
+   v2 tabla 2 (habitada 2 años)      20    28    48    48    48
+   v2 tabla 2 (habitada siempre)     24    40    80    80    80
+
+(2) impuesto a la tenencia, una casa (KRW al año)
+   precio    v1 _hold_tax   v2 _hold_tax2  C03 simple 0.2%
+     300M        109,725         59,010        600,000
+     600M        285,750        184,320      1,200,000
+    1200M        860,400        674,100      2,400,000
+    2000M      2,394,000      2,394,000      4,000,000
+
+(3) impuesto a la renta v2 (con local, deducción básica 0)
+   renta bruta   10M al año -> KRW    770,000
+   renta bruta   20M al año -> KRW  1,540,000
+   renta bruta   21M al año -> KRW  2,772,000
+   renta bruta   30M al año -> KRW  3,960,000
+
+(4) 10 años, valor 1.5x (sin otros flujos): TIRM neta de impuestos
+     600M, zona ajustada 0: siempre alquilada 3.987% / habitada 2 a 3.987%
+          (sin impuestos 4.138% antes de adquisición, tenencia y ganancia)
+     600M, zona ajustada 1: siempre alquilada 3.081% / habitada 2 a 3.987%
+          (sin impuestos 4.138% antes de adquisición, tenencia y ganancia)
+    1000M, zona ajustada 0: siempre alquilada 3.659% / habitada 2 a 3.704%
+          (sin impuestos 4.138% antes de adquisición, tenencia y ganancia)
+    1000M, zona ajustada 1: siempre alquilada 2.768% / habitada 2 a 3.704%
+          (sin impuestos 4.138% antes de adquisición, tenencia y ganancia)

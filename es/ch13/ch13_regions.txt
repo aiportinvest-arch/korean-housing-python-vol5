@@ -1,0 +1,31 @@
+mes de la tasa de conversión 202606, distritos 25, provincias 17
+
+[kr_sido_price] unidad 100 millones de wones, figura 1-2, mayor diferencia con el sitio 0
+  3 mayores: Seúl 13.467, Gyeonggi 5.794, Sejong 5.305
+  3 menores: Gangwon 1.884, Jeolla del Sur 1.764, Gyeongsang del Norte 1.68
+  mediana 2.881
+
+[kr_gu_price] unidad 100 millones de wones, figura 13-4, mayor diferencia con el sitio 0
+  3 mayores: Gangnam 28.613, Seocho 28.519, Songpa 23.517
+  3 menores: Gangbuk 6.317, Geumcheon 6.189, Dobong 6.041
+  mediana 10.825
+
+[kr_gu_growth] unidad %, nominal 10 años, figura 13-5, mayor diferencia con el sitio 0
+  3 mayores: Songpa 85.14, Seocho 66.38, Seongdong 65.87
+  3 menores: Jungnang 13.53, Geumcheon 12.65, Dobong 8.49
+  mediana 31.12
+
+[kr_gu_jeonse] unidad %, figura 13-6, mayor diferencia con el sitio 0
+  3 mayores: Gangbuk 63.39, Jungnang 63.36, Guro 60.89
+  3 menores: Yongsan 43.51, Gangnam 42.93, Songpa 41.93
+  mediana 54.83
+
+[kr_gu_conv] unidad %, figura 13-7, mayor diferencia con el sitio 0
+  3 mayores: Jung 5.26, Yongsan 5.22, Geumcheon 5.18
+  3 menores: Guro 4.48, Jungnang 4.44, Gangseo 4.33
+  mediana 4.76
+
+[renta bruta aprox. = tasa de conversión x razón jeonse]
+  3 menores: Songpa 1.88%, Gangnam 2.04%, Yangcheon 2.17%
+  3 mayores: Jung 3.06%, Geumcheon 3.10%, Gangbuk 3.11%
+[correlación de precio y razón jeonse por distrito] -0.88 (25 distritos, descriptivo)

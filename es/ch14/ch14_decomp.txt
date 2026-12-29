@@ -1,0 +1,15 @@
+[verif.] reg 1: 185 ventanas, mayor brecha con windows2 del motor 0.0e+00
+[verif.] reg 2: 185 ventanas, mayor brecha con windows2 del motor 0.0e+00
+
+[partes] depto. resto del país, 1,200 mill., MIRR real
+        media en 185 ventanas de 10 años (%)
+  única casa: tres impuestos apagados 0.6175%, encendidos 0.3320% -> costo 0.285pp
+    uno enc.: tenencia 0.071, renta 0.080, ganancia 0.133
+    uno apag.: tenencia 0.072, renta 0.081, ganancia 0.133
+    impuesto/precio: tenencia 0.93%, renta 1.17%, ganancia 2.24%
+  segunda casa: tres impuestos apagados 0.6175%, encendidos -0.8977% -> costo 1.515pp
+    uno enc.: tenencia 0.437, renta 0.544, ganancia 0.559
+    uno apag.: tenencia 0.412, renta 0.519, ganancia 0.557
+    impuesto/precio: tenencia 5.62%, renta 6.98%, ganancia 8.70%
+  brecha d = -1.230pp = -(1.515 - 0.285) + brecha sin impuestos +0.0000
+  también sin impuesto de compra: única casa 0.9092%, segunda casa 0.9092%

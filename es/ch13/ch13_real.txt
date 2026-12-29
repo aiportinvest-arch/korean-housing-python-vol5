@@ -1,0 +1,27 @@
+muestra 2001-01 a 2026-07, 307 meses
+
+[1] veredicto principal K3 (B 1,999)
+  d = 0.428725  intervalo [0.3446, 0.5129]  c = 1.9694  improve
+  guardado d = 0.428725  intervalo [0.3446, 0.5129]  improve
+  diferencia 0.0e+00 / 0.0e+00
+
+[2] volatilidad anual sin suavizado: H_CAP_APT 10.23%, H_NONCAP_APT 7.25%, H_DETACHED 2.38%
+  pesos iguales 5.84%, correlación 1 (media) 6.62%
+  caída: real 42.9%, correlación 1 35.3%, diversificación pura 7.6%p
+  correlación, todo el periodo: [0.712 0.502 0.419]  guardado [0.712 0.502 0.419]
+  correlación, a la baja 74 meses: [0.449 0.293 0.235]  guardado [0.449 0.293 0.235]
+  antes del empalme (a 2003-10), 33 meses: caída 39.3%
+  después (desde 2003-11), 273 meses: caída 47.8%
+
+[3] mundos frontera: d poblacional con la k guardada
+    (dos trayectorias de 1.2 millones de meses)
+  T0_0: k = 2.6298  d poblacional = +0.00000 (objetivo +0.00)
+    brecha de trayectorias/vara 0.0203 (guardado 0.0203)  eventos guardados 3/500
+  T1p_0: k = 2.2573  d poblacional = +0.10000 (objetivo +0.10)
+    brecha de trayectorias/vara 0.0174 (guardado 0.0174)  eventos guardados 26/500
+  T1m_0: k = 3.0003  d poblacional = -0.10000 (objetivo -0.10)
+    brecha de trayectorias/vara 0.0232 (guardado 0.0232)  eventos guardados 31/500
+
+[4] prueba nula reducida T1p (R 60, B 199; original R 500, B 999)
+  mundos con 'demostrado' aunque |d| <= vara: 1/60 = 1.7%, CP95 [0.000, 0.089]
+  corrida original guardada: 26/500 = 5.2%

@@ -1,0 +1,19 @@
+[A] formula
+  equal-weight volatility 5.82%, fall 1 - 0.0582/0.102 = 42.9%
+  correlation 1 (mean volatility) 6.60%, fall 35.3%
+  -> pure diversification 7.6%p, calmer series 35.3%p
+
+[B] synthetic sample (307 months, 306 after)
+  fall d = 43.7% (yardstick 10%)
+  capital apts: phi 0.77, annual volatility 3.93% -> 10.60% (true 10.2%)
+  non-capital apts: phi 0.80, annual volatility 2.53% -> 7.59% (true 7.2%)
+  detached: phi 0.72, annual volatility 0.78% -> 1.92% (true 2.4%)
+  correlations after: [0.7  0.54 0.42] (put in 0.71 0.50 0.42)
+
+[D] knob k (swing multiplier) -> fall
+  k=1.0: d = +43.7%
+  k=1.5: d = +31.1%
+  k=2.0: d = +18.3%
+  k=2.5: d = +5.2%
+  k=3.0: d = -7.9%
+  k where d = +10%: 2.317 (inside this sample; the engine uses a 1.2 million month path)

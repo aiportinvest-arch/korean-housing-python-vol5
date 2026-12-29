@@ -1,0 +1,20 @@
+datos sintéticos, 307 meses, phi para quitar suavizado = 0.597, 295 ventanas de 12 meses
+g     w=5%   w=10%  w=15%  w=20%   (d = CE(w) - CE(0), pp al año)
+1.0   +0.22  +0.44  +0.66  +0.88   pérdida máx. 0.88 pp, mejor peso 20%
+2.0   +0.26  +0.51  +0.76  +1.00   pérdida máx. 1.00 pp, mejor peso 20%
+4.0   +0.33  +0.64  +0.95  +1.25   pérdida máx. 1.25 pp, mejor peso 20%
+6.5   +0.42  +0.82  +1.21  +1.58   pérdida máx. 1.58 pp, mejor peso 20%
+celdas con |d| estimada sobre 0.25 pp: 15
+[(1.0, 10), (1.0, 15), (1.0, 20), (2.0, 5), (2.0, 10), (2.0, 15), (2.0, 20), (4.0, 5), (4.0, 10), (4.0, 15), (4.0, 20), (6.5, 5), (6.5, 10), (6.5, 15), (6.5, 20)]
+nota: la etiqueta exige que todo el intervalo simultáneo quede
+fuera de la vara, no solo la estimación (core8.judge).
+bootstrap B=300: valor crítico de familia c = 2.19 (16 celdas)
+  g 1.0 w  5%: +0.22 [+0.05, +0.40]  etiq. +0
+  g 1.0 w 20%: +0.88 [+0.19, +1.57]  etiq. +0
+  g 2.0 w  5%: +0.26 [+0.07, +0.44]  etiq. +0
+  g 2.0 w 20%: +1.00 [+0.28, +1.72]  etiq. +1
+  g 4.0 w  5%: +0.33 [+0.12, +0.53]  etiq. +0
+  g 4.0 w 20%: +1.25 [+0.46, +2.04]  etiq. +1
+  g 6.5 w  5%: +0.42 [+0.18, +0.66]  etiq. +0
+  g 6.5 w 20%: +1.58 [+0.66, +2.51]  etiq. +1
+celdas con etiqueta mejor (+1): 6/16, peor 0/16

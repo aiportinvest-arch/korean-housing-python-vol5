@@ -1,0 +1,24 @@
+75th percentile of 12-month inflation = 3.34%, flagged months = 74 of 307
+Flagged months by year: 2002:2, 2003:7, 2004:7, 2005:2, 2007:2, 2008:12, 2009:4, 2010:3, 2011:12, 2012:1, 2021:2, 2022:12, 2023:8
+Runs: 2002-11~2003-04; 2003-10~2004-01; 2004-05~2004-10; 2005-01~2005-02; 2007-11~2009-04; 2010-01~2010-01; 2010-09~2010-10; 2011-01~2012-01; 2021-11~2023-05; 2023-08~2023-10
+
+C08a: yardstick 0 pp, exact population True, B=4999 0.9 s
+  c_boot 2.324 / stored c_boot 2.324, stored c used 3.331
+  Cap. apts    d  -4.68  [-13.19,  +3.83]  uncertain
+       stored  -4.68 [-13.19,  +3.83] uncertain_zero_in
+  Non-cap apts d  +0.54  [-10.63, +11.70]  uncertain
+       stored  +0.54 [-10.63, +11.70] uncertain_zero_in
+  Detached     d  -2.83  [ -5.48,  -0.17]  worse
+       stored  -2.83 [ -5.48,  -0.17] worsen
+
+C08b: yardstick 1 pp, exact population True, B=4999 0.9 s
+  c_boot 2.410 / stored c_boot 2.410, stored c used 3.763
+  Cap. apts    d  -3.98  [-12.87,  +4.91]  uncertain
+       stored  -3.98 [-12.87,  +4.91] uncertain_zero_in
+  Non-cap apts d  +1.24  [-10.83, +13.31]  uncertain
+       stored  +1.24 [-10.83, +13.31] uncertain_zero_in
+  Detached     d  -2.13  [ -5.06,  +0.80]  uncertain
+       stored  -2.13 [ -5.06,  +0.80] uncertain_zero_in
+
+Mean monthly real log return, flagged months:
+  houses [-0.4    0.045 -0.239]%, cash -0.059% -> cash -0.70% a year

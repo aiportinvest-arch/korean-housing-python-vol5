@@ -1,0 +1,11 @@
+(1) discounted extra payments KRW 42,651,014, total paid in 242.7M, MIRR 2.14% / price alone 4.14%
+(2) 305 months after unsmoothing, 185 10-year windows
+   LTV  0%: MIRR mean +3.56%, std 0.62%, per risk +5.69, diff +0.00, underwater 0
+   LTV 40%: MIRR mean +3.84%, std 0.96%, per risk +3.99, diff -1.70, underwater 0
+   LTV 60%: MIRR mean +4.04%, std 1.21%, per risk +3.35, diff -2.35, underwater 0
+   LTV 70%: MIRR mean +4.16%, std 1.36%, per risk +3.07, diff -2.62, underwater 0
+(3) B_MAIN = 1999 -> 1b-ii main verdict replications 399
+(3) B_MAIN = 4999 -> 1b-ii main verdict replications 999
+(4) B =  399: c over 20 seeds 2.173 to 2.547 (std 0.085)
+(4) B =  999: c over 20 seeds 2.312 to 2.455 (std 0.046)
+(4) B = 4999: c over 20 seeds 2.368 to 2.438 (std 0.020)

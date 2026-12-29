@@ -1,0 +1,54 @@
+[1] impuestos de las funciones del motor (KRW)
+  _acq1: 500m 1.00%, 600m 1.00%, 750m 2.00%, 900m 3.00%, 1200m 3.00%
+  _hold_tax2 600m: reg1 184,320, reg2 697,680
+  _hold_tax2 1200m: reg1 674,100, reg2 4,615,500
+  _hold_tax2 2000m: reg1 2,394,000, reg2 11,730,000
+  _rent_tax 18,000,000: 1,386,000
+  _rent_tax 20,000,000: 1,540,000
+  _rent_tax 20,001,000: 2,640,132
+  _rent_tax 25,000,000: 3,300,000
+  _ltd(10,0,F) 0.20  _ltd(10,10,T) 0.80  _ltd(10,2,T) 0.48
+  ADJ (supuesto de zona de ajuste): {'H_CAP_APT': 1, 'H_NONCAP_APT': 0, 'H_DETACHED': 0}
+
+[2] kr_1bii 2001-02 a 2026-07, 306 meses -> 185 ventanas de 10 años
+  calculado en 12.0 s (9 celdas x 999 remuestreos x dos libros)
+  celda                d(pp)  intervalo       código | igual
+  capital 600m         -1.45  [-2.72, -0.19]  uncertain_below_yard  | sí
+  capital 1200m        -1.46  [-2.56, -0.36]  uncertain_below_yard  | sí
+  capital 2000m        -1.20  [-2.37, -0.03]  uncertain_below_yard  | sí
+  resto 600m           -1.17  [-2.01, -0.33]  uncertain_below_yard  | sí
+  resto 1200m          -1.23  [-1.70, -0.76]  worsen  | sí
+  resto 2000m          -0.72  [-1.05, -0.39]  uncertain_below_yard  | sí
+  (sens) capital 600m  -0.95  [-1.99, +0.09]  uncertain_zero_in  | sí
+  (sens) capital 1200m -1.07  [-1.62, -0.52]  worsen  | sí
+  (sens) capital 2000m -0.70  [-1.08, -0.31]  uncertain_below_yard  | sí
+
+[3] informe del libro (MIRR real mediana, ventanas de 10 años;
+    p10 = percentil 10)
+  capital 600m: trayectorias con pérdida 0/0
+    única casa -0.52% (p10 -1.55%)
+    segunda    -1.96% (p10 -2.56%)
+  capital 1200m: trayectorias con pérdida 0/0
+    única casa -0.90% (p10 -1.75%)
+    segunda    -2.36% (p10 -2.79%)
+  capital 2000m: trayectorias con pérdida 0/0
+    única casa -1.39% (p10 -2.17%)
+    segunda    -2.58% (p10 -2.96%)
+  resto 600m: trayectorias con pérdida 0/0
+    única casa +1.47% (p10 -2.45%)
+    segunda    +0.16% (p10 -2.94%)
+  resto 1200m: trayectorias con pérdida 0/0
+    única casa +1.06% (p10 -2.66%)
+    segunda    -0.38% (p10 -3.33%)
+  resto 2000m: trayectorias con pérdida 0/0
+    única casa +0.18% (p10 -3.12%)
+    segunda    -0.63% (p10 -3.49%)
+  (sens) capital 600m: trayectorias con pérdida 0/0
+    única casa -0.16% (p10 -1.53%)
+    segunda    -1.10% (p10 -1.96%)
+  (sens) capital 1200m: trayectorias con pérdida 0/0
+    única casa -0.49% (p10 -1.74%)
+    segunda    -1.60% (p10 -2.37%)
+  (sens) capital 2000m: trayectorias con pérdida 0/0
+    única casa -1.14% (p10 -2.17%)
+    segunda    -1.85% (p10 -2.52%)

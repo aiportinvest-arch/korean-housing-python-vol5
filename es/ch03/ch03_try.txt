@@ -1,0 +1,20 @@
+Suma anual (%) = RY*k - mantenimiento - impuesto  (deptos. región capital)
+             cto  bajo  cto medio  cto  alto
+renta baja       +1.90      +0.30      -0.80
+renta media      +2.30      +0.70      -0.40
+renta alta       +3.50      +1.90      +0.80
+renta baja, costo medio: suma mensual 0.0250% -> total aprox. 2.61% (precio 88%)
+renta media, costo medio: suma mensual 0.0583% -> total aprox. 3.02% (precio 76%)
+renta alta, costo medio: suma mensual 0.1583% -> total aprox. 4.26% (precio 54%)
+
+[Tabla 3-0] habitada por el dueño +0.70 / renta mensual -0.51
+  (renta cobrada 2.19) / en jeonse -2.70
+  uso sin interés del depósito jeonse (depósito 60% del valor x 3%) = +1.8
+
+[ejemplo] renta 24 mill. + depósito 3 mill. = KRW 27 mill. al año, 3.38% del precio
+  menos vacancia, administración, mantenimiento e impuesto: KRW -4.21 mill. (antes de interés)
+tasa de conversión 5.0% x razón jeonse 60% = 3.00% del valor
+tasa de conversión 5.5% x razón jeonse 60% = 3.30% del valor
+tasa de conversión 5.0% x razón jeonse 70% = 3.50% del valor
+
+Ejemplos de veredicto unido: uncertain / worsen

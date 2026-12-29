@@ -1,0 +1,25 @@
+phi = 0.768, months n = 306, first 2001-02
+295 annual growths x 7 cases: max |Python - numba| 0.0e+00,
+friction events counted by the kernel 10
+
+10 events: month, start o, house weight, 12-month index change,
+and 12-month real return of stocks / bonds / house
+  2009-05 o= 3 house 21.1% index  -0.00% | S -26.5% B  +3.8% H  -8.4%
+  2009-06 o= 4 house 21.2% index  -1.17% | S -25.5% B  +6.1% H  -6.2%
+  2009-07 o= 5 house 20.0% index  -2.45% | S -17.4% B  +8.2% H  -7.0%
+  2012-06 o= 4 house 20.4% index  -2.11% | S -14.8% B  +6.4% H  -4.3%
+  2014-01 o=11 house 20.4% index  -0.84% | S  +1.1% B  -2.3% H  +2.4%
+  2019-08 o= 6 house 20.1% index  -0.12% | S -11.0% B +11.4% H  -1.2%
+  2019-09 o= 7 house 20.4% index  -0.24% | S -14.0% B +13.7% H  -0.3%
+  2022-11 o= 9 house 21.2% index  -2.69% | S -25.8% B -16.7% H -16.5%
+  2023-11 o= 9 house 20.1% index -10.89% | S  -2.8% B  -0.2% H  -7.7%
+  2024-02 o= 0 house 20.3% index  -2.37% | S  +1.6% B  +1.3% H  +3.1%
+
+Months after a 12-month fall of the index: 75 of 294
+Years with friction: [2009, 2012, 2014, 2019, 2022, 2023, 2024]
+  case 1 (delay  6, cut 0%): CE loss +0.00203 pp
+  case 2 (delay  6, cut 5%): CE loss +0.00245 pp
+  case 3 (delay  6, cut 10%): CE loss +0.00286 pp
+  case 4 (delay 12, cut 0%): CE loss +0.00133 pp
+  case 5 (delay 12, cut 5%): CE loss +0.00155 pp
+  case 6 (delay 12, cut 10%): CE loss +0.00177 pp

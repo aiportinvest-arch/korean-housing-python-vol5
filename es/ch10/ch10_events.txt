@@ -1,0 +1,25 @@
+phi = 0.768, meses n = 306, primero 2001-02
+295 crecimientos anuales x 7 casos: máx |Python - numba| 0.0e+00,
+episodios de fricción contados por el núcleo 10
+
+10 episodios: mes, inicio o, peso de la casa, cambio del índice en 12 meses,
+y rendimiento real a 12 meses de acciones / bonos / casa
+  2009-05 o= 3 casa 21.1% índice  -0.00% | A -26.5% B  +3.8% C  -8.4%
+  2009-06 o= 4 casa 21.2% índice  -1.17% | A -25.5% B  +6.1% C  -6.2%
+  2009-07 o= 5 casa 20.0% índice  -2.45% | A -17.4% B  +8.2% C  -7.0%
+  2012-06 o= 4 casa 20.4% índice  -2.11% | A -14.8% B  +6.4% C  -4.3%
+  2014-01 o=11 casa 20.4% índice  -0.84% | A  +1.1% B  -2.3% C  +2.4%
+  2019-08 o= 6 casa 20.1% índice  -0.12% | A -11.0% B +11.4% C  -1.2%
+  2019-09 o= 7 casa 20.4% índice  -0.24% | A -14.0% B +13.7% C  -0.3%
+  2022-11 o= 9 casa 21.2% índice  -2.69% | A -25.8% B -16.7% C -16.5%
+  2023-11 o= 9 casa 20.1% índice -10.89% | A  -2.8% B  -0.2% C  -7.7%
+  2024-02 o= 0 casa 20.3% índice  -2.37% | A  +1.6% B  +1.3% C  +3.1%
+
+Meses tras una caída del índice en 12 meses: 75 de 294
+Años con fricción: [2009, 2012, 2014, 2019, 2022, 2023, 2024]
+  caso 1 (demora  6, rebaja 0%): pérdida CE +0.00203 pp
+  caso 2 (demora  6, rebaja 5%): pérdida CE +0.00245 pp
+  caso 3 (demora  6, rebaja 10%): pérdida CE +0.00286 pp
+  caso 4 (demora 12, rebaja 0%): pérdida CE +0.00133 pp
+  caso 5 (demora 12, rebaja 5%): pérdida CE +0.00155 pp
+  caso 6 (demora 12, rebaja 10%): pérdida CE +0.00177 pp

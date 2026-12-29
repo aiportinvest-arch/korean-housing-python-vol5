@@ -1,0 +1,16 @@
+by hand: this month 1.2%, last month 1.0%, phi = 0.77 -> 1.87%
+by hand: this month 0.5%, last month 1.0%, phi = 0.77 -> -1.17%
+phi-hat = 0.791, std error 0.035, 95% upper phi = 0.860
+  phi=0  : vol  3.74% (x1.00), AC1 after +0.79, max DD -27.6%, mean 0.260%
+  half   : vol  4.50% (x1.20), AC1 after +0.50, max DD -28.3%, mean 0.266%
+  phi-hat: vol 10.97% (x2.93), AC1 after -0.02, max DD -33.8%, mean 0.295%
+  upper95: vol 16.44% (x4.39), AC1 after -0.08, max DD -40.2%, mean 0.316%
+true return: annual vol 9.96%, mean 0.291% (for comparison)
+  phi asked 0.50 -> used 0.50: 1/(1-phi) =   2.0, vol   5.06%, no cap    5.06%, at floor 0
+  phi asked 0.77 -> used 0.77: 1/(1-phi) =   4.3, vol   9.96%, no cap    9.96%, at floor 0
+  phi asked 0.90 -> used 0.90: 1/(1-phi) =  10.0, vol  23.29%, no cap   23.29%, at floor 0
+  phi asked 0.95 -> used 0.90: 1/(1-phi) =  10.0, vol  23.29%, no cap   47.42%, at floor 0
+  phi asked 0.99 -> used 0.90: 1/(1-phi) =  10.0, vol  23.29%, no cap  241.48%, at floor 24
+  mean block  6: median phi-hat 0.644 (sample 0.791), 2.5-97.5% [0.542, 0.717]
+  mean block 12: median phi-hat 0.714 (sample 0.791), 2.5-97.5% [0.636, 0.772]
+  mean block 36: median phi-hat 0.752 (sample 0.791), 2.5-97.5% [0.682, 0.807]

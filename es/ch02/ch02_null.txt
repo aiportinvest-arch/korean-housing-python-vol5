@@ -1,0 +1,15 @@
+mundos R = 500, historias por mundo B = 999 (registrado R=500, B=999)
+
+[T2a columnas alineadas] theta_a = 3.995823e-04 (guardado 3.995823e-04)
+  d poblacional, rango en nueve celdas [0.005000000000, 0.005000000000]
+  mundos con etiqueta falsa en la familia 52/500 = 0.104, CP95 [0.079, 0.134]
+  signo equivocado 20, anomalía True  (77 s)
+  guardado: 52/500 = 0.104, signo equivocado 20, anomalía True
+
+[T2n casi nula] mínimo en la rejilla de máx|d|/vara = 0.0605, theta_n = 3.910531e-04
+  d poblacional (pp): [-0.461, -0.491, -0.482, -0.47, -0.5, -0.491, -0.449, -0.479, -0.47]
+  mundos con etiqueta falsa en la familia 23/500 = 0.046, signo equivocado 1  (76 s)
+  guardado: 23/500 = 0.046, signo equivocado 1
+
+Regla de anomalía: más de 33 de 500 (core9.null_summary). T2a tiene 52 > 33 -> señal,
+se mantiene el veredicto (regla del paquete 1a)

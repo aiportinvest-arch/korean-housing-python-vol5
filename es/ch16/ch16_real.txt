@@ -1,0 +1,59 @@
+(1) correr otra vez las herramientas de datos, en orden
+  $ parse_book9.py
+        missing q/a: []
+      es 17 chapters; verdict rows: {1: 0, 2: 3, 3: 1, 4: 1, 5: 0, 6: 1, 7: 3, 8: 3, 9: 1, 10: 1, 11: 1, 12: 1, 13: 
+        missing q/a: []
+  $ build_ledger.py
+      {'en': 20, 'ko': 21, 'es': 21}
+      sin clasificar 0
+  $ build_tables.py
+      en 50 tables; {0: 14, 1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 3, 7: 3, 8: 3, 9: 2, 10: 2, 11: 2, 12: 2, 13: 3, 14: 3,
+      ko 60 tables; {0: 16, 1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 3, 7: 3, 8: 3, 9: 3, 10: 2, 11: 2, 12: 2, 13: 4, 14: 3,
+      es 48 tables; {0: 7, 1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 3, 7: 3, 8: 3, 9: 2, 10: 2, 11: 2, 12: 2, 13: 3, 14: 2, 
+  $ build_cells.py
+      ko cells 79 shown_worse 4 shown_better 1 no_code 0
+      es cells 126 shown_worse 4 shown_better 0 no_code 0
+      verificado: celdas con corchete faltantes 0
+  $ build_finds.py
+      {'en': {'cells': 105, 'worse': 8, 'better': 0}, 'ko': {'cells': 79, 'worse': 4, 'better': 1}, 'es': {'cells': 
+    raw_ko.json    igual al archivo del sitio: False
+    ledger.json    igual al archivo del sitio: False
+    tables.json    igual al archivo del sitio: True
+    cells.json     igual al archivo del sitio: True
+    texts_ko.json  igual al archivo del sitio: True
+    sha256 del manuscrito (16): d3a9399ff2c812f6 | en el libro: 2e529dd8664030ef
+    raw_ko sin contar la huella: capítulos iguales True / tabla A-1 igual True
+    cuerpo del libro (editions) igual: True
+(2) build_housinglab.main() ->
+ko tabs ['overview', 'cmap', 'ladder', 'loansg', 'shocks', 'regions', 'rules', 'seal', 'ledger'] html KB 231
+en tabs ['overview', 'cmap', 'ladder', 'loansg', 'shocks', 'regions', 'rules', 'seal', 'ledger'] html KB 209
+es tabs ['overview', 'cmap', 'ladder', 'loansg', 'shocks', 'regions', 'rules', 'seal', 'ledger'] html KB 220
+    valor devuelto (1 = hay palabra vetada): 0
+    nuevo ko/index.html igual al construido: False
+    líneas solo en la carpeta construida: ['<script src="/load3d.js?v=454f7387188c"></script>']
+    igual sin esa línea: True
+(3) pestañas: ['overview', 'cmap', 'ladder', 'loansg', 'shocks', 'regions', 'rules', 'seal', 'ledger']
+    primera pestaña, tres cajas: brecha −7.2 pp al año | 'incierto' | 4 / 1
+    cuadros del mapa de comparaciones: 79
+      colores: {'uncertain': 74, 'shown_worse': 4, 'shown_better': 1}
+      solo muestra principal: {'uncertain': 72, 'shown_worse': 3, 'shown_better': 1}
+      sensibilidad: {'uncertain': 2, 'shown_worse': 1}
+      celdas 'peor, demostrado': ['ko-8-2-r3c1', 'ko-11-1-r1c1', 'ko-14-1-r2c2', 'ko-14-1-r3c2']
+    tarjetas de capítulo 16 | filas de veredicto 21
+      códigos: {'uncertain': 10, 'not_printed': 4, 'desc': 4, 'shown_other': 1, 'unproven': 2, 'shown_worse': 3, 'shown_better': 1}
+    filas de la tabla de sellos 7 | tarjetas de corrección 2
+(4) cells.json por tabla:
+      2-1: {'other': 8, 'below_yard': 1}
+      3-1: {'other': 3}
+      4-1: {'below_yard': 6}
+      7-1: {'other': 16}
+      8-2: {'other': 5, 'shown_worse': 1}
+      9-1: {'other': 21}
+      10-1: {'other': 6}
+      11-1: {'shown_worse': 1, 'other': 1}
+      13-1: {'shown_better': 1}
+      14-1: {'below_yard': 6, 'shown_worse': 2, 'other': 1}
+    conteos: {'cells': 79, 'worse': 4, 'better': 1}
+(5) ko-b043 sección 16.1: 8 filas, celdas con intervalo 0
+(5) ko-b044 sección 16.2: 6 filas, celdas con intervalo 0
+(5) ko-b045 sección 16.3: 3 filas, celdas con intervalo 0

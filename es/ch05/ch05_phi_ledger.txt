@@ -1,0 +1,16 @@
+deptos. capital kr_1bii: n 306, phi estimado 0.7696, superior 95% 0.8411
+
+[C03] media de TIRM real en ventanas de 10 años (% al año) y diferencia d por riesgo (celda - sin préstamo)
+nivel     sin préstamo   70% fijo   d: ltv40-var  ltv40-fix  ltv60-var  ltv60-fix  ltv70-var  ltv70-fix
+phi=0       +0.26        -2.17     -0.400  -0.566  -0.609  -0.826  -0.714  -0.943
+mitad       +0.22        -2.23     -0.410  -0.579  -0.623  -0.841  -0.729  -0.958
+phi est.    -0.09        -2.75     -0.474  -0.655  -0.703  -0.921  -0.812  -1.031
+sup95       -0.46        -3.41     -0.487  -0.666  -0.699  -0.902  -0.790  -0.987
+
+[C05 v2] deptos. capital, siempre rentados (adj 1, residencia 0):
+fracción p(h) de ventanas que superan depósitos, y h*
+phi=0    h* ninguno en 20 p(1,3,5,10,15,20) = 0.14 0.36 0.40 0.18 0.13 0.32
+mitad    h* ninguno en 20 p(1,3,5,10,15,20) = 0.14 0.35 0.40 0.18 0.12 0.29
+phi est. h* ninguno en 20 p(1,3,5,10,15,20) = 0.13 0.33 0.37 0.15 0.07 0.22
+sup95    h* ninguno en 20 p(1,3,5,10,15,20) = 0.14 0.30 0.29 0.11 0.01 0.14
+(sin phi = reestimado como en la corrida principal: h* 21, 21 = ninguno en 20 años)

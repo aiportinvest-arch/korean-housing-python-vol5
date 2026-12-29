@@ -1,0 +1,39 @@
+tray. larga: v1 1,200,000 meses, v2 4,800,000 meses
+brecha permitida entre dos trayectorias = vara x 0.25
+
+=== Departamentos de la región capital
+  por prueba y versión: theta (desplazamiento mensual),
+  d poblacional en trayectorias 0 y 1, brecha / vara
+  T0  
+    v1 -0.005944  (+0.0000, +0.0210)  0.210
+    v2 -0.005987  (-0.0000, +0.0035)  0.035
+    brecha guardada v1 0.210, v2 0.035
+  T1p 
+    v1 -0.006552  (+0.1000, +0.1272)  0.272*
+    v2 -0.006560  (+0.1000, +0.1016)  0.016
+    brecha guardada v1 0.272, v2 0.016
+  T1m 
+    v1 -0.005215  (-0.1000, -0.0895)  0.105
+    v2 -0.005260  (-0.1000, -0.0988)  0.012
+    brecha guardada v1 0.105, v2 0.012
+  (* = sobre 0.25; v1 la marca imprecisa)
+
+=== Departamentos del resto del país
+  por prueba y versión: theta (desplazamiento mensual),
+  d poblacional en trayectorias 0 y 1, brecha / vara
+  T0  
+    v1 -0.005076  (+0.0000, -0.0118)  0.118
+    v2 -0.005138  (+0.0000, +0.0055)  0.055
+    brecha guardada v1 0.118, v2 0.055
+  T1p 
+    v1 -0.005391  (+0.1000, +0.0928)  0.072
+    v2 -0.005433  (+0.1000, +0.1071)  0.071
+    brecha guardada v1 0.072, v2 0.071
+  T1m 
+    v1 -0.004783  (-0.1000, -0.0933)  0.067
+    v2 -0.004772  (-0.1000, -0.1024)  0.024
+    brecha guardada v1 0.067, v2 0.024
+  (* = sobre 0.25; v1 la marca imprecisa)
+
+Una trayectoria 4 veces más larga debería reducir a la mitad el
+error Monte Carlo.

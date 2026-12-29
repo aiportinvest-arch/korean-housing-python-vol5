@@ -1,0 +1,26 @@
+tasa del impuesto de compra (una casa): 500m 1.00%, 600m 1.00%, 750m 2.00%, 900m 3.00%, 1200m 3.00%
+impuesto de tenencia, casa de 600m (año 1):
+  única KRW 184,320 / como segunda suma KRW 697,680 =
+    casa nueva: KRW 441,000
+    alza en la casa vieja: KRW 256,680
+    integral adicional: KRW 0
+impuesto de tenencia, casa de 1200m (año 1):
+  única KRW 674,100 / como segunda suma KRW 4,615,500 =
+    casa nueva: KRW 1,357,200
+    alza en la casa vieja: KRW 683,100
+    integral adicional: KRW 2,575,200
+impuesto de tenencia, casa de 2000m (año 1):
+  única KRW 2,394,000 / como segunda suma KRW 11,730,000 =
+    casa nueva: KRW 2,682,000
+    alza en la casa vieja: KRW 828,000
+    integral adicional: KRW 8,220,000
+impuesto a la renta, alquiler bruto KRW 18,000,000: v2 KRW 1,386,000 (v1 KRW 1,078,000)
+impuesto a la renta, alquiler bruto KRW 20,000,000: v2 KRW 1,540,000 (v1 KRW 1,232,000)
+impuesto a la renta, alquiler bruto KRW 20,001,000: v2 KRW 2,640,132 (v1 KRW 1,232,132)
+impuesto a la renta, alquiler bruto KRW 25,000,000: v2 KRW 3,300,000 (v1 KRW 1,892,000)
+deducción por tenencia, 10 años: tabla 1 20% / tabla 2 (10 años habitada) 80%
+  tabla 2 (2 años habitada) 48% / 2 años tenida 0%
+impuesto a la ganancia, única, fuera de zona: compra 3%, ganancia 3.240 (x100 mill.) -> KRW 10,111,200
+impuesto a la ganancia, única, en zona de ajuste: compra 3%, ganancia 3.240 (x100 mill.) -> KRW 85,366,600
+impuesto a la ganancia, segunda, fuera de zona: compra 3%, ganancia 3.240 (x100 mill.) -> KRW 85,366,600
+impuesto a la ganancia, segunda, en zona de ajuste: compra 8%, ganancia 2.640 (x100 mill.) -> KRW 144,903,000

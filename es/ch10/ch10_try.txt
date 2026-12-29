@@ -1,0 +1,26 @@
+[semilla 9, phi = 0.77] rebalanceo inmediato: CE = 2.993% al año
+  demora  6 m, rebaja   0%: episodios 547, pérdida CE -0.0040 pp (vara 0.25)
+  demora  6 m, rebaja   5%: episodios 547, pérdida CE +0.0092 pp (vara 0.25)
+  demora  6 m, rebaja  10%: episodios 548, pérdida CE +0.0225 pp (vara 0.25)
+  demora 12 m, rebaja   0%: episodios 451, pérdida CE -0.0065 pp (vara 0.25)
+  demora 12 m, rebaja   5%: episodios 578, pérdida CE +0.0052 pp (vara 0.25)
+  demora 12 m, rebaja  10%: episodios 578, pérdida CE +0.0164 pp (vara 0.25)
+
+20 trayectorias inventadas más (phi = 0.77): rango de la pérdida
+de CE (pp) por caso, y episodios de fricción
+  demora  6, rebaja   0%: mín -0.0072  mediana -0.0009  máx +0.0110
+  demora  6, rebaja   5%: mín +0.0020  mediana +0.0105  máx +0.0248
+  demora  6, rebaja  10%: mín +0.0112  mediana +0.0229  máx +0.0389
+  demora 12, rebaja   0%: mín -0.0101  mediana -0.0039  máx -0.0009
+  demora 12, rebaja   5%: mín +0.0053  mediana +0.0071  máx +0.0095
+  demora 12, rebaja  10%: mín +0.0138  mediana +0.0189  máx +0.0240
+  episodios (caso 1, 12 inicios): mín 427  mediana 574  máx 772
+
+phi = 0 (observado = verdadero), misma trayectoria:
+[semilla 9, phi = 0.0] rebalanceo inmediato: CE = 2.993% al año
+  demora  6 m, rebaja   0%: episodios 643, pérdida CE -0.0054 pp (vara 0.25)
+  demora  6 m, rebaja   5%: episodios 644, pérdida CE +0.0114 pp (vara 0.25)
+  demora  6 m, rebaja  10%: episodios 645, pérdida CE +0.0276 pp (vara 0.25)
+  demora 12 m, rebaja   0%: episodios 553, pérdida CE -0.0086 pp (vara 0.25)
+  demora 12 m, rebaja   5%: episodios 689, pérdida CE +0.0064 pp (vara 0.25)
+  demora 12 m, rebaja  10%: episodios 689, pérdida CE +0.0209 pp (vara 0.25)

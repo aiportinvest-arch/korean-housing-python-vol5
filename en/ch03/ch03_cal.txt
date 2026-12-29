@@ -1,0 +1,16 @@
+family C02_kr_r1_c1, cells ['H_CAP_APT-EQ', 'H_NONCAP_APT-EQ', 'H_DETACHED-EQ']
+yardstick [0.005, 0.005, 0.005], 500 calibration and 500 validation worlds, B = 999 in each
+[generator] column aligned, theta_a = 3.796666e-04 (stored 3.796666e-04)
+  population d = [0.005, 0.005, 0.005], exact_sample_statistic
+[calibration] S_r = max_i (|d_i| - yard)/s_i per world: median 0.7108 (stored 0.7108)
+  95% quantile (higher) c_cal = 2.2105 (stored 2.2105)  (77 s)
+  worlds with S_r > 0 (the point estimate alone passed the yardstick) 98.8%
+    quantile 0.50: 0.7157
+    quantile 0.80: 1.3548
+    quantile 0.90: 1.7387
+    quantile 0.95: 2.2105
+    quantile 0.99: 2.8255
+[validation] 500 worlds, seed 3000: false labels 26/500 = 0.052
+  CP95 [0.034, 0.075], wrong direction 2, anomaly False  (68 s)
+  stored: 26/500 = 0.052, wrong direction 2
+[comparison] same worlds, c_floor = 0 (bootstrap value only): false labels 31/500 = 0.062

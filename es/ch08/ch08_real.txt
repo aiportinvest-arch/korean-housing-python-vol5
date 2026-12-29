@@ -1,0 +1,26 @@
+kr_m 2001-01..2026-07 (307 meses), kr_h_long 1986-02..2026-07 (486 meses)
+
+KR_1997: datos kr_house_only, ventana 1997-01..2002-12 (72 meses)
+  Dep. cap. caída  -18.2%  inicio-fondo 22 meses
+      pico 1997-09, fondo 1998-11, recup. 21 meses, =guardado True
+
+KR_2008: datos kr_m, ventana 2008-01..2013-12 (72 meses)
+  Dep. cap. caída  -11.9%  inicio-fondo 67 meses
+      pico 2008-09, fondo 2013-08, recup. ninguna, =guardado True
+  KOSPI     caída  -42.9%  inicio-fondo 13 meses
+      pico inicio, fondo 2009-02, recup. 19 meses, =guardado True
+  KTB       caída   -5.9%  inicio-fondo 13 meses
+      pico 2009-01, fondo 2009-02, recup. 13 meses, =guardado True
+
+KR_2022: datos kr_m, ventana 2021-07..fin (61 meses)
+  Dep. cap. caída  -15.4%  inicio-fondo 22 meses
+      pico 2021-12, fondo 2023-05, recup. ninguna, =guardado True
+  KOSPI     caída  -33.4%  inicio-fondo 14 meses
+      pico inicio, fondo 2022-09, recup. 34 meses, =guardado True
+  KTB       caída  -15.6%  inicio-fondo 15 meses
+      pico 2021-08, fondo 2022-10, recup. 23 meses, =guardado True
+
+Índice de deptos. región capital sin suavizado, mismas ventanas (nominal):
+  KR_1997: phi = 0.688, índice -18.2% -> sin suavizado -25.9%
+  KR_2008: phi = 0.768, índice -11.9% -> sin suavizado -15.8%
+  KR_2022: phi = 0.768, índice -15.4% -> sin suavizado -22.9%

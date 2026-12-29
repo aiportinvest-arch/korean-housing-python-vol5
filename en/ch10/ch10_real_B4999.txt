@@ -1,0 +1,29 @@
+kr_1bi: 307 months 2001-01 to 2026-07
+family C10_kr q = 50 yardstick 0.0025 block L = 12.0
+cells ['d6-h0', 'd6-h5', 'd6-h10', 'd12-h0', 'd12-h5', 'd12-h10']
+lag-1 autocorrelation of the index phi = 0.768
+
+[1] estimate d (pp a year): recomputed, stored (main.json)
+  d6-h0    +0.00203  +0.00203  diff 6.9e-18
+  d6-h5    +0.00245  +0.00245  diff 6.9e-18
+  d6-h10   +0.00286  +0.00286  diff 6.9e-18
+  d12-h0   +0.00133  +0.00133  diff 6.9e-18
+  d12-h5   +0.00155  +0.00155  diff 6.9e-18
+  d12-h10  +0.00177  +0.00177  diff 6.9e-18
+
+[2] friction events: Korea 10 (stored 10), U.S. 13
+
+[3] B=4999: c = 3.199 (stored B=4999: 3.199), bound c_up = 2.747 (stored 2.747)
+  cell     interval(B=4999)   interval(stored)  bound, stored  code
+  d6-h0    [-0.024, +0.028]   [-0.024, +0.028]   0.0243     0.0243    uncertain_zero_in
+  d6-h5    [-0.025, +0.030]   [-0.025, +0.030]   0.0257     0.0257    uncertain_zero_in
+  d6-h10   [-0.027, +0.033]   [-0.027, +0.033]   0.0284     0.0284    uncertain_zero_in
+  d12-h0   [-0.011, +0.014]   [-0.011, +0.014]   0.0121     0.0121    uncertain_zero_in
+  d12-h5   [-0.010, +0.013]   [-0.010, +0.013]   0.0112     0.0112    uncertain_zero_in
+  d12-h10  [-0.011, +0.015]   [-0.011, +0.015]   0.0131     0.0131    uncertain_zero_in
+  largest bound / yardstick = 0.114 (stored values)
+
+[4] coverage theta=0: 0.932 (R=500), x*=0.3097: 0.938
+    gate closed (stored gate_open=False)
+  population loss in the x* world (pp): [0.2515, 0.2515, 0.2515, 0.2514, 0.2515, 0.2515]
+  x* worlds that would wrongly say 'small': 31/500

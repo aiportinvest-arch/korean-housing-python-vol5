@@ -1,0 +1,31 @@
+(1) deposit 60% of net worth, 20% of it a year late: tied up 12%
+    deposit share 30%: late 10%/20%/50% -> 3% / 6% / 15%
+    deposit share 60%: late 10%/20%/50% -> 6% / 12% / 30%
+    deposit share 90%: late 10%/20%/50% -> 9% / 18% / 45%
+(2) Table 12-1: average per case (KRW 100 million)
+    2023: accidents 43,347 / 19,350 = 2.24 per case
+          paid for owners 35,544, per case count not confirmed
+    2024: accidents 44,896 / 20,941 = 2.14 per case
+          paid for owners 39,948, per case 2.15
+    2025: accidents 12,446 / 6,677 = 1.86 per case
+          paid for owners 17,935, per case 1.97
+    same-year paid / accident amount: 2023 0.82, 2024 0.89, 2025 1.44
+(3) synthetic: the paid share is 85% every year
+    2020: accidents  5,000 paid     1,488  same-year ratio 0.30
+    2021: accidents  6,000 paid     3,698  same-year ratio 0.62
+    2022: accidents 12,000 paid     6,715  same-year ratio 0.56
+    2023: accidents 43,000 paid    18,402  same-year ratio 0.43
+    2024: accidents 45,000 paid    31,875  same-year ratio 0.71
+    2025: accidents 12,000 paid    28,092  same-year ratio 2.34
+    -> the true share is always 0.85, yet when accidents
+       fall the same-year ratio passes 1 (as in 2025)
+(4) REIT 0%, house prices +0%: usable within a year 5.00 (100% of net worth)
+(4) REIT 0%, house prices -20%: usable within a year 4.40 (88% of net worth)
+(4) REIT 20%, house prices +0%: usable within a year 5.00 (100% of net worth)
+(4) REIT 20%, house prices -20%: usable within a year 4.30 (86% of net worth)
+(4) REIT 50%, house prices +0%: usable within a year 5.00 (100% of net worth)
+(4) REIT 50%, house prices -20%: usable within a year 4.16 (83% of net worth)
+(5) 20% of the deposit  0 months late: cost about KRW 0
+(5) 20% of the deposit  3 months late: cost about KRW 525,000
+(5) 20% of the deposit  6 months late: cost about KRW 1,050,000
+(5) 20% of the deposit 12 months late: cost about KRW 2,100,000

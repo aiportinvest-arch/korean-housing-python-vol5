@@ -1,0 +1,42 @@
+[De un vistazo, números grandes] celdas con intervalo 79 / peor, demostrado 4 / mejor, demostrado 1 / otras 74
+  conteos guardados por build_finds: {'cells': 79, 'worse': 4, 'better': 1}
+  tarjeta: -7.2 pp al año | casas (solo precio) menos KOSPI: [-19.7, 5.3] -> incierto
+  tarjeta: incierto | donde terminan la mayoría
+  tarjeta: 4 / 1 | peor, demostrado en 4; mejor, demostrado en 1 (de 79 celdas)
+
+[celdas con veredicto]
+  Tabla 8-2   Casa unifamiliar, (a) rend. total real: -2.8 [-5.5, -0.2] -> shown_worse
+  Tabla 11-1  Depto. región capital, rend. por riesgo: -0.88 [-1.54, -0.21] -> shown_worse
+  Tabla 13-1  Tercios iguales (aprox. 5.8%), recorte vs capital: 42.9 [34.5, 51.3] -> shown_better
+  Tabla 14-1  Depto. fuera de la capital (no), KRW 1,200 mill.: -1.23 [-1.7, -0.76] -> shown_worse
+  Tabla 14-1  (sensibilidad) región capital, no regulada, KRW 1,200 mill.: -1.07 [-1.62, -0.52] -> shown_worse
+
+[bloques del mapa de comparaciones] tabla (número de celdas)
+  2-1(9), 3-1(3), 4-1(6), 7-1(16), 8-2(6), 9-1(21), 10-1(6), 11-1(2), 13-1(1), 14-1(9)
+
+[la lista de códigos y el color difieren] (below_yard en el código, color de uncertain)
+  Tabla 2-1 Casa unifamiliar, menos depósitos bancarios: ['below_yard', 'uncertain'] -> uncertain
+  Tabla 4-1 LTV 40% variable, rend. por riesgo: ['below_yard', 'uncertain'] -> uncertain
+  Tabla 4-1 LTV 40% fijo, rend. por riesgo: ['below_yard', 'uncertain'] -> uncertain
+  Tabla 4-1 LTV 60% variable, rend. por riesgo: ['below_yard', 'uncertain'] -> uncertain
+  Tabla 4-1 LTV 60% fijo, rend. por riesgo: ['below_yard', 'uncertain'] -> uncertain
+  Tabla 4-1 LTV 70% variable, rend. por riesgo: ['below_yard', 'uncertain'] -> uncertain
+  Tabla 4-1 LTV 70% fijo, rend. por riesgo: ['below_yard', 'uncertain'] -> uncertain
+  Tabla 14-1 Depto. región capital (sí), KRW 600 mill.: ['below_yard'] -> uncertain
+  Tabla 14-1 Depto. región capital (sí), KRW 1,200 mill.: ['below_yard'] -> uncertain
+  Tabla 14-1 Depto. región capital (sí), KRW 2,000 mill.: ['below_yard'] -> uncertain
+  Tabla 14-1 Depto. fuera de la capital (no), KRW 600 mill.: ['below_yard'] -> uncertain
+  Tabla 14-1 Depto. fuera de la capital (no), KRW 2,000 mill.: ['below_yard'] -> uncertain
+  Tabla 14-1 (sensibilidad) región capital, no regulada, KRW 2,000 mill.: ['below_yard'] -> uncertain
+
+[tarjetas de preguntas] capítulos con filas, primeros 8 (build_housinglab.overview línea 123)
+  capítulos sin filas de tabla: [1, 5, 12, 15, 16]
+  Capítulo  2  Solo el precio de la vivienda
+  Capítulo  3  Sumar la renta
+  Capítulo  4  Con hipoteca
+  Capítulo  6  Cuánto tiempo hasta que la compra rinda
+  Capítulo  7  Agregar bienes raíces
+  Capítulo  8  Crisis, tasas de interés e inflación
+  Capítulo  9  El portafolio del propietario
+  Capítulo 10  Cuando no se puede vender
+  filas de tabla en todos los capítulos: 21

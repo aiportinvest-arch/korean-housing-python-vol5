@@ -1,0 +1,26 @@
+acquisition tax rate (one home): 500m 1.00%, 600m 1.00%, 750m 2.00%, 900m 3.00%, 1200m 3.00%
+holding tax, home of 600m (year 1, flat price):
+  only home KRW 184,320 / second home adds KRW 697,680 =
+    new home: KRW 441,000
+    rise on old home: KRW 256,680
+    comprehensive add: KRW 0
+holding tax, home of 1200m (year 1, flat price):
+  only home KRW 674,100 / second home adds KRW 4,615,500 =
+    new home: KRW 1,357,200
+    rise on old home: KRW 683,100
+    comprehensive add: KRW 2,575,200
+holding tax, home of 2000m (year 1, flat price):
+  only home KRW 2,394,000 / second home adds KRW 11,730,000 =
+    new home: KRW 2,682,000
+    rise on old home: KRW 828,000
+    comprehensive add: KRW 8,220,000
+rental income tax, gross rent KRW 18,000,000: v2 KRW 1,386,000 (v1 KRW 1,078,000)
+rental income tax, gross rent KRW 20,000,000: v2 KRW 1,540,000 (v1 KRW 1,232,000)
+rental income tax, gross rent KRW 20,001,000: v2 KRW 2,640,132 (v1 KRW 1,232,132)
+rental income tax, gross rent KRW 25,000,000: v2 KRW 3,300,000 (v1 KRW 1,892,000)
+long-hold deduction, 10 years held: table 1 20% / table 2 (10 years lived) 80%
+  table 2 (2 years lived) 48% / 2 years held 0%
+capital gains tax, only home, not adj. area: acquisition 3%, gain 3.240 (x100m) -> KRW 10,111,200
+capital gains tax, only home, adj. area: acquisition 3%, gain 3.240 (x100m) -> KRW 85,366,600
+capital gains tax, second home, not adj. area: acquisition 3%, gain 3.240 (x100m) -> KRW 85,366,600
+capital gains tax, second home, adj. area: acquisition 8%, gain 2.640 (x100m) -> KRW 144,903,000

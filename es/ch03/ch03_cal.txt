@@ -1,0 +1,16 @@
+familia C02_kr_r1_c1, celdas ['H_CAP_APT-EQ', 'H_NONCAP_APT-EQ', 'H_DETACHED-EQ']
+vara [0.005, 0.005, 0.005], 500 mundos de calibración y 500 de validación, B = 999 en cada uno
+[generador] columnas alineadas, theta_a = 3.796666e-04 (guardado 3.796666e-04)
+  d poblacional = [0.005, 0.005, 0.005], exact_sample_statistic
+[calibración] S_r = max_i (|d_i| - vara)/s_i por mundo: mediana 0.7108 (guardado 0.7108)
+  cuantil 95% (higher) c_cal = 2.2105 (guardado 2.2105)  (55 s)
+  mundos con S_r > 0 (la sola estimación puntual pasó la vara) 98.8%
+    cuantil 0.50: 0.7157
+    cuantil 0.80: 1.3548
+    cuantil 0.90: 1.7387
+    cuantil 0.95: 2.2105
+    cuantil 0.99: 2.8255
+[validación] 500 mundos, semilla 3000: etiquetas falsas 26/500 = 0.052
+  CP95 [0.034, 0.075], signo equivocado 2, anomalía False  (56 s)
+  guardado: 26/500 = 0.052, signo equivocado 2
+[comparación] mismos mundos, c_floor = 0 (solo bootstrap): etiquetas falsas 31/500 = 0.062

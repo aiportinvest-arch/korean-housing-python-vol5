@@ -1,0 +1,59 @@
+(1) rerun the data tools in order
+  $ parse_book9.py
+        missing q/a: []
+      es 17 chapters; verdict rows: {1: 0, 2: 3, 3: 1, 4: 1, 5: 0, 6: 1, 7: 3, 8: 3, 9: 1, 10: 1, 11: 1, 12: 1, 13: 
+        missing q/a: []
+  $ build_ledger.py
+      {'en': 20, 'ko': 21, 'es': 21}
+      unclassified 0
+  $ build_tables.py
+      en 50 tables; {0: 14, 1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 3, 7: 3, 8: 3, 9: 2, 10: 2, 11: 2, 12: 2, 13: 3, 14: 3,
+      ko 60 tables; {0: 16, 1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 3, 7: 3, 8: 3, 9: 3, 10: 2, 11: 2, 12: 2, 13: 4, 14: 3,
+      es 48 tables; {0: 7, 1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 3, 7: 3, 8: 3, 9: 2, 10: 2, 11: 2, 12: 2, 13: 3, 14: 2, 
+  $ build_cells.py
+      ko cells 79 shown_worse 4 shown_better 1 no_code 0
+      es cells 126 shown_worse 4 shown_better 0 no_code 0
+      check passed: bracket cells missing 0
+  $ build_finds.py
+      {'en': {'cells': 105, 'worse': 8, 'better': 0}, 'ko': {'cells': 79, 'worse': 4, 'better': 1}, 'es': {'cells': 
+    raw_ko.json    equals the site's file: False
+    ledger.json    equals the site's file: False
+    tables.json    equals the site's file: True
+    cells.json     equals the site's file: True
+    texts_ko.json  equals the site's file: True
+    manuscript sha256 (first 16): d3a9399ff2c812f6 | in the ledger: 2e529dd8664030ef
+    raw_ko, apart from the hash: chapters equal True / table A-1 equal True
+    ledger body (editions) equal: True
+(2) build_housinglab.main() ->
+ko tabs ['overview', 'cmap', 'ladder', 'loansg', 'shocks', 'regions', 'rules', 'seal', 'ledger'] html KB 231
+en tabs ['overview', 'cmap', 'ladder', 'loansg', 'shocks', 'regions', 'rules', 'seal', 'ledger'] html KB 209
+es tabs ['overview', 'cmap', 'ladder', 'loansg', 'shocks', 'regions', 'rules', 'seal', 'ledger'] html KB 220
+    return value (1 means a banned word): 0
+    new ko/index.html equals the built one: False
+    lines only in the folder build: ['<script src="/load3d.js?v=454f7387188c"></script>']
+    equal without that line: True
+(3) tabs: ['overview', 'cmap', 'ladder', 'loansg', 'shocks', 'regions', 'rules', 'seal', 'ledger']
+    first tab, three boxes: gap −7.2 pp a year | 'uncertain' | 4 / 1
+    comparison map squares: 79
+      colours: {'uncertain': 74, 'shown_worse': 4, 'shown_better': 1}
+      main sample only: {'uncertain': 72, 'shown_worse': 3, 'shown_better': 1}
+      sensitivity: {'uncertain': 2, 'shown_worse': 1}
+      'worse, shown' cells: ['ko-8-2-r3c1', 'ko-11-1-r1c1', 'ko-14-1-r2c2', 'ko-14-1-r3c2']
+    chapter cards 16 | verdict rows 21
+      codes: {'uncertain': 10, 'not_printed': 4, 'desc': 4, 'shown_other': 1, 'unproven': 2, 'shown_worse': 3, 'shown_better': 1}
+    seal table rows 7 | correction cards 2
+(4) cells.json by table:
+      2-1: {'other': 8, 'below_yard': 1}
+      3-1: {'other': 3}
+      4-1: {'below_yard': 6}
+      7-1: {'other': 16}
+      8-2: {'other': 5, 'shown_worse': 1}
+      9-1: {'other': 21}
+      10-1: {'other': 6}
+      11-1: {'shown_worse': 1, 'other': 1}
+      13-1: {'shown_better': 1}
+      14-1: {'below_yard': 6, 'shown_worse': 2, 'other': 1}
+    counts: {'cells': 79, 'worse': 4, 'better': 1}
+(5) ko-b043 section 16.1: 8 rows, interval cells 0
+(5) ko-b044 section 16.2: 6 rows, interval cells 0
+(5) ko-b045 section 16.3: 3 rows, interval cells 0

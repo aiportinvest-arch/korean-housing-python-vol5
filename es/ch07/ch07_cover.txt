@@ -1,0 +1,10 @@
+regret_bound B=199: c_up = 4.071 (guardado 4.056), 0.1 s
+  celdas con cota < vara 0/75 (guardado 0/75)
+  celda de cota más baja g6.5, 20%: pérdida 0.00, cota 0.54 pp (guardado 0.58)
+pérdida poblacional (2 tray. de 1,200,000 meses): brecha máx. / vara = 0.060 (guardado 0.060), 5.5 s
+  g 1.0: pérdida poblacional 0.00 0.17 0.34 0.52 0.71
+  g 4.0: pérdida poblacional 0.21 0.13 0.06 0.02 0.00
+  g 6.5: pérdida poblacional 0.91 0.63 0.38 0.17 0.00
+regret_coverage R=40, B=99: cobertura 0.825, CP95 (fallo) [0.073, 0.328], 
+  por aversión al riesgo {'low_g<=2': 0.9, 'mid_2<g<=4': 0.95, 'high_g>4': 0.925}, 8.2 s
+guardado (R=500, B=999): cobertura 0.878, regla 0.95 -> publicar 'dentro de la pérdida tolerada' False

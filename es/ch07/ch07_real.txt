@@ -1,0 +1,25 @@
+datos 2001-01..2026-07 (307 meses), familia C06_kr, 60 celdas, bloque medio L=12.0
+deptos. capital, autocorrelación de orden 1 del índice = 0.768
+(1) estimaciones, recalculadas vs guardadas, máx. dif. = 6.11e-16
+(2) B=199 bootstrap 0.1 s. razón de s (nueva/guardada) mediana 1.053, rango 0.971 a 1.092
+    c guardadas: c_boot 2.248, c_cal 2.686, usada 2.686 / este B=199 c_boot 2.192
+    g    w     d(pp)   c guard. x s nueva   intervalo guardado  etiqueta
+    1.0    5%  -0.16   [-0.59, +0.27]           [-0.56, +0.24]   incierto
+    1.0   20%  -0.68   [-2.41, +1.05]           [-2.28, +0.92]   incierto
+    2.0    5%  -0.09   [-0.50, +0.32]           [-0.47, +0.29]   incierto
+    2.0   20%  -0.41   [-2.04, +1.21]           [-1.94, +1.11]   incierto
+    4.0    5%  +0.05   [-0.38, +0.47]           [-0.37, +0.47]   incierto
+    4.0   20%  +0.07   [-1.59, +1.74]           [-1.55, +1.70]   incierto
+    6.5    5%  +0.22   [-0.29, +0.73]           [-0.30, +0.75]   incierto
+    6.5   20%  +0.69   [-1.25, +2.64]           [-1.28, +2.67]   incierto
+    códigos de 60 celdas con c propia (B=199): {'uncertain_zero_in': 60} / guardados: {'uncertain_zero_in'}
+(3) familia de pérdida 75 celdas, dif. máx. vs guardadas: 6.11e-16
+    c_up guardada = 4.056, cobertura 0.878
+    por aversión al riesgo {'low_g<=2': 0.944, 'mid_2<g<=4': 0.944, 'high_g>4': 0.9339999999999999}, publicable False
+    Tabla 7-2 rehecha: pérdida estimada / cota superior U (pp al año)
+    γ                 0%            5%           10%           15%           20%
+    1.0      0.00/ 0.47    0.16/ 0.70    0.33/ 1.36    0.50/ 2.11    0.68/ 2.87
+    2.0      0.00/ 0.80    0.09/ 0.67    0.19/ 1.01    0.30/ 1.59    0.41/ 2.24
+    4.0      0.08/ 1.77    0.04/ 1.18    0.01/ 0.76    0.00/ 0.76    0.01/ 1.14
+    6.5      0.69/ 3.37    0.47/ 2.38    0.28/ 1.48    0.13/ 0.73    0.00/ 0.58
+    celdas con cota < vara 0.25 pp: 0/75, cota más baja 0.35 pp

@@ -1,0 +1,8 @@
+(1) casa: caída máxima -18.8%, inicio a fondo 28 meses, fondo a recup. ninguna
+(1) acción: caída máxima -41.5%, inicio a fondo 11 meses, fondo a recup. 41 meses
+(2) corte (inflación 12 meses) 4.01%, meses marcados 74 de 307 (25.0% de 296 utilizables)
+    tramos marcados (bloques seguidos) = 5
+    (a) rendimiento total real en meses marcados (al año)
+        = expm1(12 x -0.150%) = -1.78%  (vara 0)
+    (b) casa - depósitos = -1.78 - (-2.40) = +0.62 pp  (vara 1 pp)
+    rendimiento real de la casa, todos los meses (al año) = -1.31%

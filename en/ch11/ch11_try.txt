@@ -1,0 +1,19 @@
+KRW 600M home, jeonse ratio 60%, 2% buying cost -> own cash 2.52 eok
+(without a loan or deposit 6.12 eok, 2.4 times)
+  after 2 years, price +5%, ratio stays 60%:
+    new deposit 3.78 eok, change +0.180 eok = +7% of own cash
+  after 2 years, price -10%, ratio 55%:
+    new deposit 2.97 eok, change -0.630 eok = -25% of own cash
+
+Made-up path (ratio noise 0.003): deposit fell at least once
+  in 140 of 186 10-year windows (75%)
+  one repayment > 10% / 25% / 50% of own cash: 34 / 0 / 0 windows, max 15%
+
+Made-up path (ratio noise 0.006): deposit fell at least once
+  in 182 of 186 10-year windows (98%)
+  one repayment > 10% / 25% / 50% of own cash: 54 / 0 / 0 windows, max 23%
+
+(real data, capital region: 115 of 185; 53 / 30 / 13; max 64%: ch11_real.py)
+
+50 paths: share of windows with a fall, median 36% (min 0%, max 78%),
+  share above 25%, median 0% (max 22%)

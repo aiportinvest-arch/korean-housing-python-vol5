@@ -1,0 +1,38 @@
+kr_m: 307 meses 2001-01 a 2026-07
+
+deptos. capital: phi estimado 0.7681 (guardado 0.7681), error est. 0.0365, n 307
+  nivel    phi usado vol/año corr.KOSPI AC1 desp. caída máx  piso
+  phi=0    0.000     3.70%   +0.031      +0.770          -15.4%   0
+  mitad    0.384     4.49%   +0.057      +0.549          -15.8%   0
+  phi est. 0.768    10.23%   +0.086      +0.168          -22.9%   0
+  sup95    0.840    14.89%   +0.089      +0.120          -33.5%   0
+  múltiplo de volatilidad (phi est. / phi=0) 2.761, sup95 / phi est. 1.456
+
+deptos. resto: phi estimado 0.8014 (guardado 0.8014), error est. 0.0341, n 307
+  nivel    phi usado vol/año corr.KOSPI AC1 desp. caída máx  piso
+  phi=0    0.000     2.41%   +0.018      +0.802          -13.1%   0
+  mitad    0.401     2.89%   +0.024      +0.545          -13.2%   0
+  phi est. 0.801     7.25%   +0.027      +0.057          -16.5%   0
+  sup95    0.868    11.00%   +0.027      +0.004          -23.4%   0
+  múltiplo de volatilidad (phi est. / phi=0) 3.011, sup95 / phi est. 1.517
+
+unifamiliares: phi estimado 0.7735 (guardado 0.7735), error est. 0.0362, n 307
+  nivel    phi usado vol/año corr.KOSPI AC1 desp. caída máx  piso
+  phi=0    0.000     0.85%   -0.055      +0.773           -5.3%   0
+  mitad    0.387     1.03%   -0.052      +0.541           -5.6%   0
+  phi est. 0.773     2.38%   -0.035      +0.137           -7.6%   0
+  sup95    0.844     3.49%   -0.030      +0.088          -10.2%   0
+  múltiplo de volatilidad (phi est. / phi=0) 2.798, sup95 / phi est. 1.466
+
+máx. diferencia con lo guardado (vol., corr., caída) 0.0e+00
+
+índice capital 2001-01..04, rend. mensual (%): [0.087, 1.185, 0.9, 1.071]
+sin suavizar con phi est. (%, 2001-02..04):   [4.82, -0.045, 1.638]
+a mano 2001-02: (1.185 - 0.768x0.087) / 0.232 = 4.820
+phi bootstrap deptos. capital: 2.5% 0.580  mediana 0.705  97.5% 0.803  (superior 95% analítico 0.840)
+phi bootstrap deptos. resto  : 2.5% 0.613  mediana 0.733  97.5% 0.822  (superior 95% analítico 0.868)
+phi bootstrap unifamiliares  : 2.5% 0.584  mediana 0.703  97.5% 0.772  (superior 95% analítico 0.844)
+deptos. capital φ̂: kr_m 0.7681 / kr_1bii 0.7696
+deptos. resto   φ̂: kr_m 0.8014 / kr_1bii 0.8021
+unifamiliares   φ̂: kr_m 0.7735 / kr_1bii 0.7730
+ventanas de 10 años: kr_m índice crudo 188 (cap. 2) / kr_1bii 305 meses sin suavizar -> range(0, n-H) 185 (cap. 4)

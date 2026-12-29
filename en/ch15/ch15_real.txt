@@ -1,0 +1,26 @@
+(1) RULE_TABLES['ko'] = ['ko-b036', 'ko-b038', 'ko-b039', 'ko-b040', 'ko-b041']
+    rules_pane HTML: 3428 characters, 5 <details> boxes
+    box 1: chapter 14, 14-3 (5 body rows, 2 columns)
+    box 2: chapter 15, 15-1 (4 body rows, 3 columns)
+    box 3: chapter 15, 15-2 (5 body rows, 3 columns)
+    box 4: chapter 15, 15.2 (3 body rows, 6 columns)
+    box 5: chapter 15, 15.3 (3 body rows, 4 columns)
+    how-to-read boxes: 4
+(2) source of the chosen tables
+    ko-b036: chapter 14, 14-3, caption, ban_hit=False
+    ko-b038: chapter 15, 15-1, caption, ban_hit=False
+    ko-b039: chapter 15, 15-2, caption, ban_hit=False
+    ko-b040: chapter 15, section 15.2, no caption, section title used, ban_hit=False
+    ko-b041: chapter 15, section 15.3, no caption, section title used, ban_hit=False
+    Korean tables with ban_hit on (id, chapter): [('ko-b002', 1)]
+(3) how table_html treats cell text
+    <b>worse, shown</b> &lt;b&gt;tag&lt;/b&gt; &amp; sign
+(4) same ids after one table is added at the end of ch. 13
+    ko-b036: was ch.14 14-3  ->  now ch.14 14-1
+    ko-b038: was ch.15 15-1  ->  now ch.14 (verdict table)
+    ko-b039: was ch.15 15-2  ->  now ch.15 15-1
+    ko-b040: was ch.15 15.2  ->  now ch.15 15-2
+    ko-b041: was ch.15 15.3  ->  now ch.15 15.2
+(5) ids found again by the (chapter, number/section) key:
+    ['ko-b037', 'ko-b039', 'ko-b040', 'ko-b041', 'ko-b042']
+    same cells: True

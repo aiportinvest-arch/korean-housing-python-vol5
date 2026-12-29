@@ -1,0 +1,20 @@
+synthetic data, 307 months, unsmoothing phi = 0.597, 295 12-month windows
+g     w=5%   w=10%  w=15%  w=20%   (d = CE(w) - CE(0), pp a year)
+1.0   +0.22  +0.44  +0.66  +0.88   max regret 0.88 pp, best weight 20%
+2.0   +0.26  +0.51  +0.76  +1.00   max regret 1.00 pp, best weight 20%
+4.0   +0.33  +0.64  +0.95  +1.25   max regret 1.25 pp, best weight 20%
+6.5   +0.42  +0.82  +1.21  +1.58   max regret 1.58 pp, best weight 20%
+cells with estimate |d| above 0.25 pp: 15
+[(1.0, 10), (1.0, 15), (1.0, 20), (2.0, 5), (2.0, 10), (2.0, 15), (2.0, 20), (4.0, 5), (4.0, 10), (4.0, 15), (4.0, 20), (6.5, 5), (6.5, 10), (6.5, 15), (6.5, 20)]
+note: a label needs the whole simultaneous interval outside the
+yardstick, not just the estimate (core8.judge).
+bootstrap B=300: family critical value c = 2.19 (16 cells)
+  g 1.0 w  5%: +0.22 [+0.05, +0.40]  label +0
+  g 1.0 w 20%: +0.88 [+0.19, +1.57]  label +0
+  g 2.0 w  5%: +0.26 [+0.07, +0.44]  label +0
+  g 2.0 w 20%: +1.00 [+0.28, +1.72]  label +1
+  g 4.0 w  5%: +0.33 [+0.12, +0.53]  label +0
+  g 4.0 w 20%: +1.25 [+0.46, +2.04]  label +1
+  g 6.5 w  5%: +0.42 [+0.18, +0.66]  label +0
+  g 6.5 w 20%: +1.58 [+0.66, +2.51]  label +1
+cells labelled better (+1): 6/16, worse 0/16

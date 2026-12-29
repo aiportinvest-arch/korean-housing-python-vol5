@@ -1,0 +1,11 @@
+(1) pagos extra descontados KRW 42,651,014, total pagado 242.7 mill., TIRM 2.14% / solo precio 4.14%
+(2) 305 meses sin suavizar, 185 ventanas de 10 años
+   LTV  0%: TIRM media +3.56%, desv. 0.62%, por riesgo +5.69, dif. +0.00, bajo agua 0
+   LTV 40%: TIRM media +3.84%, desv. 0.96%, por riesgo +3.99, dif. -1.70, bajo agua 0
+   LTV 60%: TIRM media +4.04%, desv. 1.21%, por riesgo +3.35, dif. -2.35, bajo agua 0
+   LTV 70%: TIRM media +4.16%, desv. 1.36%, por riesgo +3.07, dif. -2.62, bajo agua 0
+(3) B_MAIN = 1999 -> repeticiones del veredicto 1b-ii 399
+(3) B_MAIN = 4999 -> repeticiones del veredicto 1b-ii 999
+(4) B =  399: c en 20 semillas 2.173 a 2.547 (desv. 0.085)
+(4) B =  999: c en 20 semillas 2.312 a 2.455 (desv. 0.046)
+(4) B = 4999: c en 20 semillas 2.368 a 2.438 (desv. 0.020)

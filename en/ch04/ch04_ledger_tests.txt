@@ -1,0 +1,13 @@
+windows 180 (n 300 - H 120), max |MIRR| 0.0e+00
+(2) constant growth            ledger +0.0490702075  hand +0.0490702075  diff 0.0e+00
+(3) rate 0, LTV 60%            ledger +0.0730639943  hand +0.0730639931  diff 1.2e-09
+(4) one-time trade cost        ledger -0.0029808447  hand -0.0029808447  diff 0.0e+00
+(5) flat deposit: MIRR         0.0e+00
+(6) 100M at 4%, 30 years: first payment KRW 477,415, principal KRW 144,082
+(7) KRW   600M: acquisition 1.00%, holding tax (v1) KRW 285,750 = 0.048%
+(7) KRW   750M: acquisition 2.00%, holding tax (v1) KRW 402,187 = 0.054%
+(7) KRW  1200M: acquisition 3.00%, holding tax (v1) KRW 860,400 = 0.072%
+(7) KRW  2000M: acquisition 3.00%, holding tax (v1) KRW 2,394,000 = 0.120%
+(8) growth 0.1%/month: LTV 0/40/70% MIRR +0.22% / -1.11% / -2.78%
+(8) growth 0.4%/month: LTV 0/40/70% MIRR +3.74% / +3.49% / +3.21%
+All checks done

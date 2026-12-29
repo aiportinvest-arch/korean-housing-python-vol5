@@ -1,0 +1,33 @@
+(1) DC/IRP balance 10,000 -> risk assets (REITs, REIT ETFs included)
+    at most 7,000
+(1b) account 10,000, risk assets 7,500 = 75% -> over the cap
+    (excess 500)
+(2) IRP only 600 a year -> base 600, credit 12% 72 / 15% 90
+(2) IRP only 900 a year -> base 900, credit 12% 108 / 15% 135
+(2) IRP only 1,200 a year -> base 900, credit 12% 108 / 15% 135
+(2b) savings 900 + IRP 0 -> base 600, credit at 12% 72
+(2b) savings 600 + IRP 300 -> base 900, credit at 12% 108
+(2b) savings 300 + IRP 600 -> base 900, credit at 12% 108
+(2c) putting in 2,000 across both exceeds the payment limit
+    1,800 by 200
+(3) 1,000 taken out as pension under 70: tax 50.0 (5.0%)
+(3) 1,000 taken out as pension 70-79: tax 40.0 (4.0%)
+(3) 1,000 taken out as pension 80+: tax 30.0 (3.0%)
+(3) 1,000 taken out other than as pension: tax 165.0 (16.5%)
+(4) 1,000, only a 4% dividend reinvested 10 years: inside 1,480
+    (before withdrawal), outside 1,395 (15.4% dividend tax assumed)
+    -> inside, pension tax (5/4/3%) or 16.5% applies on the
+       way out; which part depends on the tax credit
+    -> REIT return and risk are not in this calculation
+(5) trading:
+      home you own = rare
+      price index = none (a yardstick)
+      listed REIT/ETF = daily
+(5) risk:
+      home you own = one house as is
+      price index = averaged away
+      listed REIT/ETF = moves with stocks
+(5) account:
+      home you own = no
+      price index = no
+      listed REIT/ETF = yes (in 70%)

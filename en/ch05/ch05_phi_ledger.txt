@@ -1,0 +1,16 @@
+capital apts kr_1bii: n 306, phi-hat 0.7696, 95% upper 0.8411
+
+[C03] real MIRR mean over 10-year windows (% a year) and difference d in return per risk (cell - no loan)
+level    no-loan mean  70%-fixed mean  d: ltv40-var  ltv40-fix  ltv60-var  ltv60-fix  ltv70-var  ltv70-fix
+phi=0     +0.26        -2.17     -0.400  -0.566  -0.609  -0.826  -0.714  -0.943
+half      +0.22        -2.23     -0.410  -0.579  -0.623  -0.841  -0.729  -0.958
+phi-hat    -0.09        -2.75     -0.474  -0.655  -0.703  -0.921  -0.812  -1.031
+upper95    -0.46        -3.41     -0.487  -0.666  -0.699  -0.902  -0.790  -0.987
+
+[C05 v2] capital apts, rented all along (adj 1, residence 0):
+share p(h) of windows beating deposits, and h*
+phi=0  h* none within 20 y p(1,3,5,10,15,20) = 0.14 0.36 0.40 0.18 0.13 0.32
+half   h* none within 20 y p(1,3,5,10,15,20) = 0.14 0.35 0.40 0.18 0.12 0.29
+phi-hat h* none within 20 y p(1,3,5,10,15,20) = 0.13 0.33 0.37 0.15 0.07 0.22
+upper95 h* none within 20 y p(1,3,5,10,15,20) = 0.14 0.30 0.29 0.11 0.01 0.14
+(no phi given = re-estimated as in the main run: h* 21, 21 = none within 20 years)

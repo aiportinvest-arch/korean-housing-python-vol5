@@ -1,0 +1,12 @@
+(1) held  1 years: yearly loss from trade costs alone -3.88%
+(1) held  2 years: yearly loss from trade costs alone -1.96%
+(1) held  3 years: yearly loss from trade costs alone -1.31%
+(1) held  5 years: yearly loss from trade costs alone -0.79%
+(1) held 10 years: yearly loss from trade costs alone -0.40%
+(1) held 20 years: yearly loss from trade costs alone -0.20%
+(2) p(h): 1:0.16 2:0.43 3:0.47 5:0.41 8:0.54 10:0.63 15:0.99 20:0.88
+    h* = 8 years; against the 5-year yardstick: longer
+(3) Bonferroni over 1 cell(s): interval [2, 21] -> uncertain  (21 = none in 20 y)
+(3) Bonferroni over 6 cell(s): interval [2, 21] -> uncertain  (21 = none in 20 y)
+    h* counts: 2:27, 3:10, 4:1, 6:1, 8:2, 9:2, 10:1, 18:1, 21:15
+    mean 7.85, std 8.11: 21 is mixed in as a number, so not used for verdicts

@@ -1,0 +1,38 @@
+kr_m: 307 months 2001-01 to 2026-07
+
+capital apts: phi-hat 0.7681 (stored 0.7681), std error 0.0365, n 307
+  level   phi used  vol/yr  KOSPI corr  AC1 after   max DD  at floor
+  phi0     0.000     3.70%   +0.031      +0.770          -15.4%   0
+  half     0.384     4.49%   +0.057      +0.549          -15.8%   0
+  hat      0.768    10.23%   +0.086      +0.168          -22.9%   0
+  upper95  0.840    14.89%   +0.089      +0.120          -33.5%   0
+  volatility multiple (phi-hat / phi=0) 2.761, 95% upper / phi-hat 1.456
+
+non-capital apts: phi-hat 0.8014 (stored 0.8014), std error 0.0341, n 307
+  level   phi used  vol/yr  KOSPI corr  AC1 after   max DD  at floor
+  phi0     0.000     2.41%   +0.018      +0.802          -13.1%   0
+  half     0.401     2.89%   +0.024      +0.545          -13.2%   0
+  hat      0.801     7.25%   +0.027      +0.057          -16.5%   0
+  upper95  0.868    11.00%   +0.027      +0.004          -23.4%   0
+  volatility multiple (phi-hat / phi=0) 3.011, 95% upper / phi-hat 1.517
+
+detached: phi-hat 0.7735 (stored 0.7735), std error 0.0362, n 307
+  level   phi used  vol/yr  KOSPI corr  AC1 after   max DD  at floor
+  phi0     0.000     0.85%   -0.055      +0.773           -5.3%   0
+  half     0.387     1.03%   -0.052      +0.541           -5.6%   0
+  hat      0.773     2.38%   -0.035      +0.137           -7.6%   0
+  upper95  0.844     3.49%   -0.030      +0.088          -10.2%   0
+  volatility multiple (phi-hat / phi=0) 2.798, 95% upper / phi-hat 1.466
+
+max gap from stored values (vol, corr, drawdown) 0.0e+00
+
+capital index 2001-01..04, monthly return (%): [0.087, 1.185, 0.9, 1.071]
+unsmoothed with phi-hat (%, 2001-02..04):      [4.82, -0.045, 1.638]
+by hand 2001-02: (1.185 - 0.768x0.087) / 0.232 = 4.820
+phi-hat bootstrap capital apts    : 2.5% 0.580  median 0.705  97.5% 0.803  (analytic 95% upper 0.840)
+phi-hat bootstrap non-capital apts: 2.5% 0.613  median 0.733  97.5% 0.822  (analytic 95% upper 0.868)
+phi-hat bootstrap detached        : 2.5% 0.584  median 0.703  97.5% 0.772  (analytic 95% upper 0.844)
+capital apts φ̂: kr_m 0.7681 / kr_1bii 0.7696
+non-capital apts φ̂: kr_m 0.8014 / kr_1bii 0.8021
+detached φ̂: kr_m 0.7735 / kr_1bii 0.7730
+10-year windows: kr_m raw index rolling 188 (ch. 2) / kr_1bii 305 months after unsmoothing -> range(0, n-H) 185 (ch. 4)

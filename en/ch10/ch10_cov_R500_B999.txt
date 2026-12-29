@@ -1,0 +1,9 @@
+population loss (pp, mean of 2 long paths): [0.00105 0.00273 0.00443 0.00141 0.00296 0.00453]
+two-path gap / yardstick = 0.000536  (9 s)
+
+R=500, B=999: worlds whose bound covers every cell 466/500 = 0.932
+  uncovered worlds by cell: {'d6-h0': 1, 'd6-h5': 1, 'd6-h10': 1, 'd12-h0': 5, 'd12-h5': 27, 'd12-h10': 27}
+  median bound across worlds (pp): [0.0196 0.0221 0.0258 0.0108 0.0108 0.0145]
+  smallest bound (pp): [-0.00245  0.00168  0.00407  0.00093  0.00085  0.0019 ]
+stored (R=500, B=999): coverage 0.932, 95% range of misses [0.048, 0.094]
+elapsed 422 s

@@ -1,0 +1,23 @@
+Casa de KRW 600M, razón jeonse 60%, costo de compra 2%
+-> capital propio 2.52 eok
+(sin préstamo ni depósito 6.12 eok, 2.4 veces)
+  a los 2 años, precio +5%, razón sigue en 60%:
+    nuevo depósito 3.78 eok, cambio +0.180 eok = +7% del capital
+  a los 2 años, precio -10%, razón 55%:
+    nuevo depósito 2.97 eok, cambio -0.630 eok = -25% del capital
+
+Trayectoria inventada (ruido 0.003): el depósito bajó al menos
+  una vez en 140 de 186 ventanas de 10 años (75%)
+  una devolución > 10% / 25% / 50% del capital:
+    34 / 0 / 0 ventanas, máx 15%
+
+Trayectoria inventada (ruido 0.006): el depósito bajó al menos
+  una vez en 182 de 186 ventanas de 10 años (98%)
+  una devolución > 10% / 25% / 50% del capital:
+    54 / 0 / 0 ventanas, máx 23%
+
+(datos reales, región capital: 115 de 185; 53 / 30 / 13;
+ máx 64%: ch11_real.py)
+
+50 trayectorias: parte de ventanas con baja, mediana 36% (mín 0%, máx 78%),
+  parte sobre 25%, mediana 0% (máx 22%)

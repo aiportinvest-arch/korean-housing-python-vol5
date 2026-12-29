@@ -1,0 +1,33 @@
+cap2 capital-KOSPI: punto −7.20, intervalo [−19.7, 5.30], de celda
+    códigos ['uncertain'] -> color uncertain
+    barra: cero 69.2%, inicio 16.7%, ancho 66.7%, punto 50.0%
+cap2 casa-depós.: punto −1.40, intervalo [−2.60, −0.10], de celda
+    códigos ['below_yard', 'uncertain'] -> color uncertain
+    barra: cero 83.8%, inicio 16.2%, ancho 64.9%, punto 47.4%
+cap4 40% variable: punto −0.47, intervalo [−0.93, −0.02], de fila
+    códigos ['below_yard', 'uncertain'] -> color uncertain
+    barra: cero 83.6%, inicio 16.4%, ancho 65.7%, punto 49.6%
+cap8 casas (a): punto −2.80, intervalo [−5.50, −0.20], de fila
+    códigos ['shown_worse'] -> color shown_worse
+    barra: cero 83.7%, inicio 16.3%, ancho 65.0%, punto 49.4%
+cap11 capital: punto −0.88, intervalo [−1.54, −0.21], de fila
+    códigos ['shown_worse'] -> color shown_worse
+    barra: cero 84.9%, inicio 15.1%, ancho 60.3%, punto 45.0%
+cap11 resto: punto −0.81, intervalo [−2.00, 0.39], de fila
+    códigos ['uncertain'] -> color uncertain
+    barra: cero 72.5%, inicio 16.7%, ancho 66.7%, punto 49.9%
+cap13 tres series: punto 42.9, intervalo [34.5, 51.3], de fila
+    códigos ['shown_better'] -> color shown_better
+    barra: cero 7.0%, inicio 64.8%, ancho 28.1%, punto 78.9%
+cap14 resto 1,200m: punto −1.23, intervalo [−1.70, −0.76], de celda
+    códigos ['shown_worse'] -> color shown_worse
+    barra: cero 89.2%, inicio 10.8%, ancho 43.3%, punto 32.5%
+cap14 sens. 1,200m: punto −1.07, intervalo [−1.62, −0.52], de celda
+    códigos ['shown_worse'] -> color shown_worse
+    barra: cero 87.3%, inicio 12.7%, ancho 50.7%, punto 38.0%
+cap14 sens. 600m: punto −0.95, intervalo [−1.99, 0.09], de celda
+    códigos ['zero_inside'] -> color uncertain
+    barra: cero 80.4%, inicio 16.7%, ancho 66.7%, punto 50.0%
+celdas por color: {'uncertain': 5, 'shown_worse': 4, 'shown_better': 1}
+peor, demostrado: figura 16-1 3 celdas / sitio 4 celdas
+celdas del cap. 14: figura 16-1 6 / sitio 9 (incluye tres de sensibilidad)

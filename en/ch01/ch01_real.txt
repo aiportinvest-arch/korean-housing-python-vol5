@@ -1,0 +1,28 @@
+Constants: BASE_SEED 20261012 | B_MAIN 1999 | B_NULL 999 | R_NULL 500 | LONG 1200000
+Constants: PHI_CAP 0.9 | R_FLOOR -0.95 | SEED_NULL 1000 | SEED_LONG 9000
+
+[seeds] first three draws of rng_for(q, s, world, rep)
+  main verdict s=0           [0.743378, 0.416194, 0.078477]
+  null T0 cell 0 (1000+100)  [0.303077, 0.998873, 0.439505]
+  calibration c_cal (2000)   [0.055028, 0.569709, 0.18522]
+  validation (3000)          [0.382265, 0.157372, 0.258159]
+  long path (9000)           [0.611492, 0.842016, 0.044349]
+  same arguments give the same values again: True
+
+[sb_index] shape (1999, 307), share of continuing months 0.9166 (expected about 1 - 1/12 = 0.9167)
+
+[C01_kr] sample 2001-01 to 2026-07, 307 months, 9 cells, yardstick 0.005
+  Capital-KOSPI     d  -7.17  [-19.70,  +5.35]  uncertain_zero_in
+  Capital-KTB       d  +0.15  [ -5.57,  +5.88]  uncertain_zero_in
+  Capital-Deposit   d  +1.70  [ -2.92,  +6.31]  uncertain_zero_in
+  Non-cap-KOSPI     d  -8.46  [-21.31,  +4.38]  uncertain_zero_in
+  Non-cap-KTB       d  -1.13  [ -4.94,  +2.67]  uncertain_zero_in
+  Non-cap-Deposit   d  +0.41  [ -2.85,  +3.66]  uncertain_zero_in
+  Detached-KOSPI    d -10.24  [-23.36,  +2.88]  uncertain_zero_in
+  Detached-KTB      d  -2.91  [ -6.40,  +0.57]  uncertain_zero_in
+  Detached-Deposit  d  -1.37  [ -2.64,  -0.10]  uncertain_below_yard
+  family critical value c = 2.6353  (stored 2.6353)
+  max difference from stored d, s, lo, hi: 8.33e-17, codes match True
+
+[seal 1a] sealed 2026-10-13T09:22:10Z, 15 files, files with a changed hash: none
+  bundle hash recomputed fd09af4ec09ec833... / recorded fd09af4ec09ec833...

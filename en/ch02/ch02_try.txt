@@ -1,0 +1,9 @@
+Geometric real a year: stocks +9.72%, houses +2.02% -> gap d = -7.70 pp
+Arithmetic real a year: stocks +12.28%, houses +2.01%  (the volatile asset is inflated more)
+Bootstrap s = 4.71 pp, one-cell interval (1.96) [-16.94, +1.54]
+As part of a nine-cell family (engine c = 2.635) [-20.12, +4.72]
+Number of 10-year windows = 188 (= 307 - 120 + 1)
+  Houses: losing windows 0%, 10th pct +1.0%, median +2.0%, 90th pct +3.2%
+  Stocks: losing windows 1%, 10th pct +2.9%, median +7.8%, 90th pct +12.9%
+Share of months two neighbouring windows have in common = 0.992 -> 188 windows are not independent
+Independent 10-year spans: at most 2

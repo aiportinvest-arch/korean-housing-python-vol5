@@ -1,0 +1,28 @@
+(1) long-holding deduction (%)   held 3y   5y   10y   15y   20y
+   v1 (years x 8%, max 80%)          24    40    80    80    80
+   v2 Table 1 (never lived in)        6    10    20    30    30
+   v2 Table 2 (lived in 2 years)     20    28    48    48    48
+   v2 Table 2 (lived in all along)   24    40    80    80    80
+
+(2) holding tax, one home (KRW a year)
+   price     v1 _hold_tax   v2 _hold_tax2  C03 simple 0.2%
+     300M        109,725         59,010        600,000
+     600M        285,750        184,320      1,200,000
+    1200M        860,400        674,100      2,400,000
+    2000M      2,394,000      2,394,000      4,000,000
+
+(3) rental income tax v2 (local tax in, basic deduction 0)
+   gross rent   10M a year -> KRW    770,000
+   gross rent   20M a year -> KRW  1,540,000
+   gross rent   21M a year -> KRW  2,772,000
+   gross rent   30M a year -> KRW  3,960,000
+
+(4) held 10 years, value 1.5x (no other flows): after-tax MIRR
+     600M, adjusted area 0: rented all along 3.987% / lived 2 y 3.987%
+          (untaxed 4.138% less acquisition, holding and gains taxes)
+     600M, adjusted area 1: rented all along 3.081% / lived 2 y 3.987%
+          (untaxed 4.138% less acquisition, holding and gains taxes)
+    1000M, adjusted area 0: rented all along 3.659% / lived 2 y 3.704%
+          (untaxed 4.138% less acquisition, holding and gains taxes)
+    1000M, adjusted area 1: rented all along 2.768% / lived 2 y 3.704%
+          (untaxed 4.138% less acquisition, holding and gains taxes)

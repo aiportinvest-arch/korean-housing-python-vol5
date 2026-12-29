@@ -1,0 +1,26 @@
+kr_m 2001-01..2026-07 (307 months), kr_h_long 1986-02..2026-07 (486 months)
+
+KR_1997: data kr_house_only, window 1997-01..2002-12 (72 months)
+  Cap. apts drawdown  -18.2%  start-trough 22 mo
+      peak 1997-09, trough 1998-11, recovery 21 mo, =stored True
+
+KR_2008: data kr_m, window 2008-01..2013-12 (72 months)
+  Cap. apts drawdown  -11.9%  start-trough 67 mo
+      peak 2008-09, trough 2013-08, recovery none, =stored True
+  KOSPI     drawdown  -42.9%  start-trough 13 mo
+      peak start, trough 2009-02, recovery 19 mo, =stored True
+  KTB       drawdown   -5.9%  start-trough 13 mo
+      peak 2009-01, trough 2009-02, recovery 13 mo, =stored True
+
+KR_2022: data kr_m, window 2021-07..end (61 months)
+  Cap. apts drawdown  -15.4%  start-trough 22 mo
+      peak 2021-12, trough 2023-05, recovery none, =stored True
+  KOSPI     drawdown  -33.4%  start-trough 14 mo
+      peak start, trough 2022-09, recovery 34 mo, =stored True
+  KTB       drawdown  -15.6%  start-trough 15 mo
+      peak 2021-08, trough 2022-10, recovery 23 mo, =stored True
+
+Unsmoothed capital-region apartment index, same windows (nominal):
+  KR_1997: phi = 0.688, index -18.2% -> unsmoothed -25.9%
+  KR_2008: phi = 0.768, index -11.9% -> unsmoothed -15.8%
+  KR_2022: phi = 0.768, index -15.4% -> unsmoothed -22.9%

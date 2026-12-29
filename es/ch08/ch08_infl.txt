@@ -1,0 +1,24 @@
+percentil 75 de la inflación a 12 meses = 3.34%, meses marcados = 74 de 307
+Meses marcados por año: 2002:2, 2003:7, 2004:7, 2005:2, 2007:2, 2008:12, 2009:4, 2010:3, 2011:12, 2012:1, 2021:2, 2022:12, 2023:8
+Tramos: 2002-11~2003-04; 2003-10~2004-01; 2004-05~2004-10; 2005-01~2005-02; 2007-11~2009-04; 2010-01~2010-01; 2010-09~2010-10; 2011-01~2012-01; 2021-11~2023-05; 2023-08~2023-10
+
+C08a: vara 0 pp, población exacta True, B=4999 0.6 s
+  c_boot 2.324 / c_boot guardada 2.324, c usada guardada 3.331
+  Dep. cap.    d  -4.68  [-13.19,  +3.83]  incierto
+      guardado  -4.68 [-13.19,  +3.83] uncertain_zero_in
+  Dep. resto   d  +0.54  [-10.63, +11.70]  incierto
+      guardado  +0.54 [-10.63, +11.70] uncertain_zero_in
+  Unifam.      d  -2.83  [ -5.48,  -0.17]  peor
+      guardado  -2.83 [ -5.48,  -0.17] worsen
+
+C08b: vara 1 pp, población exacta True, B=4999 0.6 s
+  c_boot 2.410 / c_boot guardada 2.410, c usada guardada 3.763
+  Dep. cap.    d  -3.98  [-12.87,  +4.91]  incierto
+      guardado  -3.98 [-12.87,  +4.91] uncertain_zero_in
+  Dep. resto   d  +1.24  [-10.83, +13.31]  incierto
+      guardado  +1.24 [-10.83, +13.31] uncertain_zero_in
+  Unifam.      d  -2.13  [ -5.06,  +0.80]  incierto
+      guardado  -2.13 [ -5.06,  +0.80] uncertain_zero_in
+
+Media mensual del rendimiento log real, meses marcados:
+  casas [-0.4    0.045 -0.239]%, efectivo -0.059% -> efectivo -0.70% al año

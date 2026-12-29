@@ -1,0 +1,54 @@
+[1] taxes from the engine functions (KRW)
+  _acq1: 500m 1.00%, 600m 1.00%, 750m 2.00%, 900m 3.00%, 1200m 3.00%
+  _hold_tax2 600m: reg1 184,320, reg2 697,680
+  _hold_tax2 1200m: reg1 674,100, reg2 4,615,500
+  _hold_tax2 2000m: reg1 2,394,000, reg2 11,730,000
+  _rent_tax 18,000,000: 1,386,000
+  _rent_tax 20,000,000: 1,540,000
+  _rent_tax 20,001,000: 2,640,132
+  _rent_tax 25,000,000: 3,300,000
+  _ltd(10,0,F) 0.20  _ltd(10,10,T) 0.80  _ltd(10,2,T) 0.48
+  ADJ (adjustment-area assumption): {'H_CAP_APT': 1, 'H_NONCAP_APT': 0, 'H_DETACHED': 0}
+
+[2] kr_1bii 2001-02 to 2026-07, 306 months -> 185 10-year windows
+  computed in 12.9 s (9 cells x 999 resamples x two ledgers)
+  cell                 d(pp)  interval        code  | same
+  capital 600m         -1.45  [-2.72, -0.19]  uncertain_below_yard  | yes
+  capital 1200m        -1.46  [-2.56, -0.36]  uncertain_below_yard  | yes
+  capital 2000m        -1.20  [-2.37, -0.03]  uncertain_below_yard  | yes
+  non-cap 600m         -1.17  [-2.01, -0.33]  uncertain_below_yard  | yes
+  non-cap 1200m        -1.23  [-1.70, -0.76]  worsen  | yes
+  non-cap 2000m        -0.72  [-1.05, -0.39]  uncertain_below_yard  | yes
+  (sens) capital 600m  -0.95  [-1.99, +0.09]  uncertain_zero_in  | yes
+  (sens) capital 1200m -1.07  [-1.62, -0.52]  worsen  | yes
+  (sens) capital 2000m -0.70  [-1.08, -0.31]  uncertain_below_yard  | yes
+
+[3] ledger report (median real MIRR, 10-year windows;
+    p10 = 10th percentile)
+  capital 600m: loss paths 0/0
+    only home -0.52% (p10 -1.55%)
+    second    -1.96% (p10 -2.56%)
+  capital 1200m: loss paths 0/0
+    only home -0.90% (p10 -1.75%)
+    second    -2.36% (p10 -2.79%)
+  capital 2000m: loss paths 0/0
+    only home -1.39% (p10 -2.17%)
+    second    -2.58% (p10 -2.96%)
+  non-cap 600m: loss paths 0/0
+    only home +1.47% (p10 -2.45%)
+    second    +0.16% (p10 -2.94%)
+  non-cap 1200m: loss paths 0/0
+    only home +1.06% (p10 -2.66%)
+    second    -0.38% (p10 -3.33%)
+  non-cap 2000m: loss paths 0/0
+    only home +0.18% (p10 -3.12%)
+    second    -0.63% (p10 -3.49%)
+  (sens) capital 600m: loss paths 0/0
+    only home -0.16% (p10 -1.53%)
+    second    -1.10% (p10 -1.96%)
+  (sens) capital 1200m: loss paths 0/0
+    only home -0.49% (p10 -1.74%)
+    second    -1.60% (p10 -2.37%)
+  (sens) capital 2000m: loss paths 0/0
+    only home -1.14% (p10 -2.17%)
+    second    -1.85% (p10 -2.52%)

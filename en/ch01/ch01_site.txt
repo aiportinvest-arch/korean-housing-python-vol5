@@ -1,0 +1,42 @@
+[At a glance, big numbers] cells with an interval 79 / worse, shown 4 / better, shown 1 / others 74
+  counts stored by build_finds: {'cells': 79, 'worse': 4, 'better': 1}
+  card: -7.2 pp a year | houses (price only) minus KOSPI: [-19.7, 5.3] -> uncertain
+  card: uncertain | where most comparisons end
+  card: 4 / 1 | worse, shown in 4, better, shown in 1 (of 79 cells)
+
+[cells with a verdict]
+  Table 8-2   Detached house, (a) real total return: -2.8 [-5.5, -0.2] -> shown_worse
+  Table 11-1  Capital-region apt, return per unit of risk: -0.88 [-1.54, -0.21] -> shown_worse
+  Table 13-1  Equal thirds (about 5.8%), cut vs capital only: 42.9 [34.5, 51.3] -> shown_better
+  Table 14-1  Non-capital apt (no), KRW 1.2bn: -1.23 [-1.7, -0.76] -> shown_worse
+  Table 14-1  (sensitivity) capital region, not regulated, KRW 1.2bn: -1.07 [-1.62, -0.52] -> shown_worse
+
+[comparison-map blocks] table (number of cells)
+  2-1(9), 3-1(3), 4-1(6), 7-1(16), 8-2(6), 9-1(21), 10-1(6), 11-1(2), 13-1(1), 14-1(9)
+
+[code list and screen colour differ] (below_yard in the code, coloured uncertain)
+  Table 2-1 Detached house, minus bank deposits: ['below_yard', 'uncertain'] -> uncertain
+  Table 4-1 LTV 40% adjustable, return per unit of risk: ['below_yard', 'uncertain'] -> uncertain
+  Table 4-1 LTV 40% fixed, return per unit of risk: ['below_yard', 'uncertain'] -> uncertain
+  Table 4-1 LTV 60% adjustable, return per unit of risk: ['below_yard', 'uncertain'] -> uncertain
+  Table 4-1 LTV 60% fixed, return per unit of risk: ['below_yard', 'uncertain'] -> uncertain
+  Table 4-1 LTV 70% adjustable, return per unit of risk: ['below_yard', 'uncertain'] -> uncertain
+  Table 4-1 LTV 70% fixed, return per unit of risk: ['below_yard', 'uncertain'] -> uncertain
+  Table 14-1 Capital-region apt (yes), KRW 600m: ['below_yard'] -> uncertain
+  Table 14-1 Capital-region apt (yes), KRW 1.2bn: ['below_yard'] -> uncertain
+  Table 14-1 Capital-region apt (yes), KRW 2.0bn: ['below_yard'] -> uncertain
+  Table 14-1 Non-capital apt (no), KRW 600m: ['below_yard'] -> uncertain
+  Table 14-1 Non-capital apt (no), KRW 2.0bn: ['below_yard'] -> uncertain
+  Table 14-1 (sensitivity) capital region, not regulated, KRW 2.0bn: ['below_yard'] -> uncertain
+
+[question cards] chapters with table rows, first 8 (build_housinglab.overview line 123)
+  chapters without table rows: [1, 5, 12, 15, 16]
+  Chapter  2  House Prices Alone
+  Chapter  3  Adding Rent
+  Chapter  4  With a Mortgage
+  Chapter  6  Years to Break Even
+  Chapter  7  Adding Real Estate
+  Chapter  8  Crises, Interest Rates and Inflation
+  Chapter  9  The Homeowner's Portfolio
+  Chapter 10  If You Cannot Sell
+  table rows over all chapters: 21

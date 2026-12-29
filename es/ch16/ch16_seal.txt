@@ -1,0 +1,18 @@
+paquete   huella del sitio = registro, recalculada; sin cambios
+1a        fd09af4ec09ec833 fd09af4ec09ec833 True
+          sellado 2026-10-13T09:22:10Z  archivos 15/15 iguales
+1b-la     52f472eca3ecc641 52f472eca3ecc641 True
+          sellado 2026-10-13T09:22:10Z  archivos 15/15 iguales
+1b-i-a    c32deb929fb476d6 c32deb929fb476d6 True
+          sellado 2026-10-13T12:44:07Z  archivos 19/19 iguales
+1b-i-b    03e6f47a9c6ffabe 03e6f47a9c6ffabe True
+          sellado 2026-10-13T13:56:30Z  archivos 21/21 iguales
+1b-ii     9eb2d3cc1bead423 9eb2d3cc1bead423 True
+          sellado 2026-10-13T13:56:31Z  archivos 22/22 iguales
+1b-ii v2  bea496042c19113c bea496042c19113c True
+          sellado 2026-10-13T20:46:37Z  archivos 22/22 iguales
+bfix      709966419b64fed7 709966419b64fed7 True
+          sellado 2026-10-13T21:37:17Z  archivos 14/14 iguales
+tarjetas de corrección:
+  sello 709966419b64fed7  sellado 2026-10-13 21:37:17 UTC
+  sello bea496042c19113c  sellado 2026-10-13 20:46:37 UTC

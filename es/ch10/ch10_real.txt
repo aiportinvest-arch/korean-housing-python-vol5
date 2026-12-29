@@ -1,0 +1,29 @@
+kr_1bi: 307 meses 2001-01 a 2026-07
+familia C10_kr q = 50 vara 0.0025 bloque L = 12.0
+celdas ['d6-h0', 'd6-h5', 'd6-h10', 'd12-h0', 'd12-h5', 'd12-h10']
+autocorrelación de orden 1 del índice phi = 0.768
+
+[1] estimación d (pp al año): recalculada, guardada (main.json)
+  d6-h0    +0.00203  +0.00203  dif. 6.9e-18
+  d6-h5    +0.00245  +0.00245  dif. 6.9e-18
+  d6-h10   +0.00286  +0.00286  dif. 6.9e-18
+  d12-h0   +0.00133  +0.00133  dif. 6.9e-18
+  d12-h5   +0.00155  +0.00155  dif. 6.9e-18
+  d12-h10  +0.00177  +0.00177  dif. 6.9e-18
+
+[2] episodios de fricción: Corea 10 (guardado 10), EE. UU. 13
+
+[3] B=399: c = 3.034 (guardada B=4999: 3.199), cota c_up = 2.622 (guardada 2.747)
+  celda    intervalo(B=399)  intervalo(guardado)  cota, guardada  código
+  d6-h0    [-0.022, +0.026]   [-0.024, +0.028]   0.0226     0.0243    uncertain_zero_in
+  d6-h5    [-0.023, +0.028]   [-0.025, +0.030]   0.0241     0.0257    uncertain_zero_in
+  d6-h10   [-0.025, +0.030]   [-0.027, +0.033]   0.0266     0.0284    uncertain_zero_in
+  d12-h0   [-0.009, +0.012]   [-0.011, +0.014]   0.0102     0.0121    uncertain_zero_in
+  d12-h5   [-0.008, +0.011]   [-0.010, +0.013]   0.0101     0.0112    uncertain_zero_in
+  d12-h10  [-0.010, +0.014]   [-0.011, +0.015]   0.0120     0.0131    uncertain_zero_in
+  mayor cota / vara = 0.114 (valores guardados)
+
+[4] cobertura theta=0: 0.932 (R=500), x*=0.3097: 0.938
+    filtro cerrado (guardado gate_open=False)
+  pérdida poblacional en el mundo x* (pp): [0.2515, 0.2515, 0.2515, 0.2514, 0.2515, 0.2515]
+  mundos x* que dirían 'pequeña' por error: 31/500

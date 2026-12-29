@@ -1,0 +1,16 @@
+a mano: este mes 1.2%, mes previo 1.0%, phi = 0.77 -> 1.87%
+a mano: este mes 0.5%, mes previo 1.0%, phi = 0.77 -> -1.17%
+phi estimado = 0.791, error est. 0.035, phi superior 95% = 0.860
+  phi=0   : vol.  3.74% (x1.00), AC1 después +0.79, caída máx. -27.6%, media 0.260%
+  mitad   : vol.  4.50% (x1.20), AC1 después +0.50, caída máx. -28.3%, media 0.266%
+  phi est.: vol. 10.97% (x2.93), AC1 después -0.02, caída máx. -33.8%, media 0.295%
+  sup95   : vol. 16.44% (x4.39), AC1 después -0.08, caída máx. -40.2%, media 0.316%
+rendimiento real: vol. anual 9.96%, media 0.291% (para comparar)
+  phi pedido 0.50 -> usado 0.50: 1/(1-phi) =   2.0, vol.   5.06%, sin tope    5.06%, en el piso 0
+  phi pedido 0.77 -> usado 0.77: 1/(1-phi) =   4.3, vol.   9.96%, sin tope    9.96%, en el piso 0
+  phi pedido 0.90 -> usado 0.90: 1/(1-phi) =  10.0, vol.  23.29%, sin tope   23.29%, en el piso 0
+  phi pedido 0.95 -> usado 0.90: 1/(1-phi) =  10.0, vol.  23.29%, sin tope   47.42%, en el piso 0
+  phi pedido 0.99 -> usado 0.90: 1/(1-phi) =  10.0, vol.  23.29%, sin tope  241.48%, en el piso 24
+  bloque medio  6: mediana phi 0.644 (muestra 0.791), 2.5-97.5% [0.542, 0.717]
+  bloque medio 12: mediana phi 0.714 (muestra 0.791), 2.5-97.5% [0.636, 0.772]
+  bloque medio 36: mediana phi 0.752 (muestra 0.791), 2.5-97.5% [0.682, 0.807]

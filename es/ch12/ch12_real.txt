@@ -1,0 +1,36 @@
+$ build_tables.py
+  en 50 tables; {0: 14, 1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 3, 7: 3, 8: 3, 9: 2, 10: 2, 11: 2, 12: 2, 13: 3, 14: 3, 15: 2}
+  ko 60 tables; {0: 16, 1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 3, 7: 3, 8: 3, 9: 3, 10: 2, 11: 2, 12: 2, 13: 4, 14: 3, 15: 5, 16: 3}
+  es 48 tables; {0: 7, 1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 3, 7: 3, 8: 3, 9: 2, 10: 2, 11: 2, 12: 2, 13: 3, 14: 2, 15: 3, 16: 3, 17: 2}
+$ build_loans_rent.py
+  {'en': {'mortgage': 2, 'holding': 2, 'fixed_vs_adjustable': 1, 'rent_or_buy': 1}, 'ko': {'mortgage': 2, 'holding': 2, 'jeonse': 1, 'tax_loan_rules': 2}, 'es': {'mortgage': 2, 'holding': 2, 'rent_or_buy_us': 1, 'home_country_vs_401k': 1, 'indexed_loans': 1}}
+(1) tables.json reconstruido == tables.json del sitio: True
+    loans_rent.json también igual: True
+(2) tablas del capítulo 12 en el conjunto ko
+    ko-b029 tabla 12-1: 3 filas, 5 columnas, celdas con intervalo 0
+    ko-b030 tabla (sin número): 2 filas, 3 columnas, celdas con intervalo 0
+(3) por caso, recalculado del texto que leyó el sitio
+    (unidad: 100 millones de wones)
+    2023: accidentes 43,347 / 19,350 = 2.24  |  pagado 35,544  razón del año 0.82
+    2024: accidentes 44,896 / 20,941 = 2.14  |  pagado 39,948  razón del año 0.89
+    2025: accidentes 12,446 / 6,677 = 1.86  |  pagado 17,935  razón del año 1.44
+(4) build_loans_rent, selección coreana:
+    mortgage: [('ko-b008', 4), ('ko-b009', 4)]
+    holding: [('ko-b013', 6), ('ko-b014', 6)]
+    jeonse: [('ko-b027', 11)]
+    tax_loan_rules: [('ko-b035', 14), ('ko-b036', 14)]
+    alguna tabla del capítulo 12 en ella: False
+(5) tablas en la pestaña de préstamos, renta e impuestos:
+    4-1 (mortgage): 6 celdas
+    11-1 (jeonse): 2 celdas
+    14-1 (second_home_tax): 9 celdas
+    build_housinglab.py lee loans_rent.json: False
+    cells.json tiene una celda del capítulo 12: False
+(6) tarjeta del capítulo 12: filas de veredicto 0
+    tarjetas de la primera pestaña (capítulos): [2, 3, 4, 6, 7, 8, 9, 10]
+(7) H_CAP_APT: brecha rend./riesgo -0.875 [-1.540, -0.211] B=999 código ['worsen']
+    bajó el depósito: 115/185 ventanas = 62.2%
+    sobre 10/25/50% del capital: 53/30/13 (sobre 25%: 16.2%)
+(7) H_NONCAP_APT: brecha rend./riesgo -0.809 [-2.004, +0.387] B=999 código ['uncertain_zero_in']
+    bajó el depósito: 107/185 ventanas = 57.8%
+    sobre 10/25/50% del capital: 70/25/0 (sobre 25%: 13.5%)

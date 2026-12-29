@@ -1,0 +1,8 @@
+(1) house: max drawdown -18.8%, start to trough 28 mo, trough to recovery none
+(1) stock: max drawdown -41.5%, start to trough 11 mo, trough to recovery 41 mo
+(2) cutoff (12-month inflation) 4.01%, flagged months 74 of 307 (25.0% of 296 usable)
+    flagged runs (unbroken blocks) = 5
+    (a) real house total return in flagged months (a year)
+        = expm1(12 x -0.150%) = -1.78%  (yardstick 0)
+    (b) house - deposits = -1.78 - (-2.40) = +0.62 pp  (yardstick 1 pp)
+    real house return, all months (a year) = -1.31%

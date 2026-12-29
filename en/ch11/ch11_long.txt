@@ -1,0 +1,38 @@
+long path: v1 1,200,000 months, v2 4,800,000 months
+allowed gap between two paths = yardstick x 0.25
+
+=== Capital-region apartments
+  per test and version: theta (monthly price shift),
+  population d on path 0 and path 1, gap / yardstick
+  T0  
+    v1 -0.005944  (+0.0000, +0.0210)  0.210
+    v2 -0.005987  (-0.0000, +0.0035)  0.035
+    stored gap v1 0.210, v2 0.035
+  T1p 
+    v1 -0.006552  (+0.1000, +0.1272)  0.272*
+    v2 -0.006560  (+0.1000, +0.1016)  0.016
+    stored gap v1 0.272, v2 0.016
+  T1m 
+    v1 -0.005215  (-0.1000, -0.0895)  0.105
+    v2 -0.005260  (-0.1000, -0.0988)  0.012
+    stored gap v1 0.105, v2 0.012
+  (* = above 0.25; v1 marks it imprecise)
+
+=== Non-capital apartments
+  per test and version: theta (monthly price shift),
+  population d on path 0 and path 1, gap / yardstick
+  T0  
+    v1 -0.005076  (+0.0000, -0.0118)  0.118
+    v2 -0.005138  (+0.0000, +0.0055)  0.055
+    stored gap v1 0.118, v2 0.055
+  T1p 
+    v1 -0.005391  (+0.1000, +0.0928)  0.072
+    v2 -0.005433  (+0.1000, +0.1071)  0.071
+    stored gap v1 0.072, v2 0.071
+  T1m 
+    v1 -0.004783  (-0.1000, -0.0933)  0.067
+    v2 -0.004772  (-0.1000, -0.1024)  0.024
+    stored gap v1 0.067, v2 0.024
+  (* = above 0.25; v1 marks it imprecise)
+
+A path 4 times longer should halve Monte Carlo error.
