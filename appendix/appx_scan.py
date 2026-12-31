@@ -60,10 +60,11 @@ rs = ROOT / "book9_realestate" / "results9_gcp"
 print("== 자료·결과")
 print("frozen csv", len(list(fz.glob("*.csv"))), "| results9_gcp json", len(list(rs.rglob("*.json"))))
 
-# 이 책의 try 스크립트: 줄 수, 첫 줄 설명, 출력 파일 줄 수(이 파일 옆 try/ 와 try/out/)
+# 이 책의 try 스크립트: 줄 수, 첫 줄 설명, 출력 파일 줄 수
+# 한 폴더에 모두 둔 배치와 장별 폴더(chNN/) 배치 둘 다에서 찾는다
 T = Path(__file__).resolve().parent
 print("== try 스크립트")
-for p in sorted(T.glob("ch*.py")):
-    out = T / "out" / (p.stem + ".txt")
+for p in sorted(T.glob("ch*.py")) or sorted(T.parent.glob("ch*/ch*.py")):
+    out = p.parent / "out" / (p.stem + ".txt")
     head = p.read_text(encoding="utf-8").splitlines()[0].lstrip("# ")[:44]
     print(f"{p.name:22s} {nlines(p):4d}  out {nlines(out) if out.is_file() else '없음':>4}  {head}")

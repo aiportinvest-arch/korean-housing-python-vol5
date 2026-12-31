@@ -1,0 +1,110 @@
+== engine9
+engine9/bfix9.py                                92
+engine9/compare_runs.py                         44
+engine9/core9.py                               189
+engine9/core9b.py                              120
+engine9/data9.py                               180
+engine9/data9b.py                              116
+engine9/data9c.py                               97
+engine9/data9d.py                               74
+engine9/data9e.py                               34
+engine9/fetch9.py                               42
+engine9/fetch9c.py                              54
+engine9/fetch9e.py                              47
+engine9/q1a.py                                 216
+engine9/q1b_i.py                               157
+engine9/q1b_ib.py                              274
+engine9/q1b_ii.py                              312
+engine9/q1b_ii2.py                             216
+engine9/q1b_la.py                               78
+engine9/q_en1.py                               287
+engine9/q_en2.py                               159
+engine9/q_es1.py                               262
+engine9/q_v2.py                                227
+engine9/run9.py                                317
+engine9/run9b.py                               239
+engine9/run9b2.py                              270
+engine9/run9c.py                               320
+engine9/run9c2.py                              265
+engine9/run_en1.py                             280
+engine9/run_en2.py                             283
+engine9/run_es1.py                             215
+engine9/run_v2.py                              339
+engine9/seal9.py                                54
+engine9/seal9b.py                               52
+engine9/summarize9b.py                         115
+engine9/test_pool_error.py                      16
+== engine8 (los dos citados)
+engine8/core8.py                               200
+engine8/ce8.py                                 393
+== sitio
+build_housinglab.py                            321
+build_housing_site.py                          263
+data_housinglab/tools/build_cells.py           130
+data_housinglab/tools/build_finds.py            31
+data_housinglab/tools/build_ledger.py           43
+data_housinglab/tools/build_loans_rent.py       13
+data_housinglab/tools/build_manifest_check.py    14
+data_housinglab/tools/build_regions.py          81
+data_housinglab/tools/build_regions_intl.py     24
+data_housinglab/tools/build_tables.py           34
+data_housinglab/tools/parse_book9.py            59
+data_housinglab/tools/review_ledger.py           7
+src_housinglab/cells_panes.py                  195
+src_housinglab/hl_cells.js                      50
+src_housinglab/hl.js                            62
+src_housinglab/legal_footer.py                  64
+== funciones solo definidas
+book9_realestate/engine9/q_en1.py:121  u2_cols
+book9_realestate/engine9/summarize9b.py:30  _pct
+book9_web/build_housing_site.py:73  toc
+== datos y resultados
+csv congelados 24 | json en results9_gcp 5071
+== scripts de capítulos: 47
+ch01_real.py           90  salida   28  Capítulo 1, motor real: importa core
+ch01_site.py          101  salida   42  Capítulo 1, libro de resultados: rec
+ch01_try.py           103  salida   11  Capítulo 1, pruébelo usted mismo: bo
+ch02_null.py           85  salida   15  Capítulo 2, probar el método de vere
+ch02_real.py          108  salida   34  Capítulo 2, datos reales: rendimient
+ch02_try.py            73  salida    9  Capítulo 2, pruébelo usted mismo: el
+ch03_cal.py            73  salida   16  Capítulo 3, valor crítico calibrado:
+ch03_real.py          137  salida   54  Capítulo 3, datos reales: niveles de
+ch03_try.py            77  salida   20  Capítulo 3, pruébelo usted mismo: ap
+ch04_ledger_tests.py   61  salida   13  Capítulo 4: pone el núcleo q1b_ii.wi
+ch04_real.py           85  salida   38  Capítulo 4, datos reales: llama al n
+ch04_try.py            88  salida   11  Capítulo 4, pruébelo (datos sintétic
+ch05_phi_ledger.py     56  salida   16  Capítulo 5: hasta dónde el supuesto 
+ch05_real.py           76  salida   38  Capítulo 5, datos reales: llama en s
+ch05_try.py            78  salida   16  Capítulo 5, pruébelo (datos sintétic
+ch06_real.py           79  salida   52  Capítulo 6, datos reales: llama a q1
+ch06_tax.py            57  salida   28  Capítulo 6: da las mismas entradas a
+ch06_try.py            79  salida   12  Capítulo 6, pruébelo (datos sintétic
+ch07_cover.py          48  salida   10  ch07_cover.py: capítulo 7, datos rea
+ch07_real.py           75  salida   25  ch07_real.py: capítulo 7, datos real
+ch07_try.py            97  salida   20  ch07_try.py: capítulo 7, pruébelo (d
+ch08_infl.py           62  salida   24  ch08_infl.py - Capítulo 8, datos rea
+ch08_real.py           55  salida   26  ch08_real.py - Capítulo 8, datos rea
+ch08_try.py            69  salida    8  ch08_try.py - Capítulo 8, pruébelo (
+ch09_real.py           62  salida   25  ch09_real.py - Capítulo 9, datos rea
+ch09_try.py            63  salida   28  ch09_try.py - Capítulo 9, pruébelo (
+ch10_cov.py            52  salida    9  Capítulo 10, datos reales: repite, e
+ch10_events.py        109  salida   25  Capítulo 10, datos reales: reescribe
+ch10_real.py           77  salida   29  Capítulo 10, datos reales: carga q1b
+ch10_try.py            98  salida   26  Capítulo 10, pruébelo (sintético): c
+ch11_long.py           51  salida   39  Capítulo 11, datos reales: ¿qué tan 
+ch11_real.py           74  salida   43  Capítulo 11, datos reales: corre la 
+ch11_trace.py          95  salida   34  Capítulo 11, datos reales: reescribe
+ch11_try.py            74  salida   23  Capítulo 11, pruébelo (sintético): c
+ch12_real.py          122  salida   36  Capítulo 12, corrida real: copia las
+ch12_try.py            64  salida   31  Capítulo 12, pruébelo usted mismo: a
+ch13_real.py           95  salida   27  Capítulo 13, datos reales: importa q
+ch13_regions.py       155  salida   31  Capítulo 13, mapas: recalcula la par
+ch13_try.py            96  salida   19  Capítulo 13, pruébelo usted mismo: e
+ch14_decomp.py        151  salida   15  Capítulo 14, descomposición: q1b_ii2
+ch14_real.py           95  salida   54  Capítulo 14, datos reales: llama en 
+ch14_try.py           131  salida   26  Capítulo 14, pruébelo usted mismo: l
+ch15_real.py          119  salida   26  Capítulo 15, corrida real: llama rul
+ch15_try.py            87  salida   33  Capítulo 15, pruébelo usted mismo: c
+ch16_real.py          152  salida   59  Capítulo 16, corrida real: manuscrit
+ch16_seal.py           57  salida   18  Capítulo 16, corrida real 2: compara
+ch16_try.py            95  salida   33  Capítulo 16, pruébelo usted mismo: e

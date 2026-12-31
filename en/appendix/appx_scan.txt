@@ -1,0 +1,110 @@
+== engine9
+engine9/bfix9.py                                92
+engine9/compare_runs.py                         44
+engine9/core9.py                               189
+engine9/core9b.py                              120
+engine9/data9.py                               180
+engine9/data9b.py                              116
+engine9/data9c.py                               97
+engine9/data9d.py                               74
+engine9/data9e.py                               34
+engine9/fetch9.py                               42
+engine9/fetch9c.py                              54
+engine9/fetch9e.py                              47
+engine9/q1a.py                                 216
+engine9/q1b_i.py                               157
+engine9/q1b_ib.py                              274
+engine9/q1b_ii.py                              312
+engine9/q1b_ii2.py                             216
+engine9/q1b_la.py                               78
+engine9/q_en1.py                               287
+engine9/q_en2.py                               159
+engine9/q_es1.py                               262
+engine9/q_v2.py                                227
+engine9/run9.py                                317
+engine9/run9b.py                               239
+engine9/run9b2.py                              270
+engine9/run9c.py                               320
+engine9/run9c2.py                              265
+engine9/run_en1.py                             280
+engine9/run_en2.py                             283
+engine9/run_es1.py                             215
+engine9/run_v2.py                              339
+engine9/seal9.py                                54
+engine9/seal9b.py                               52
+engine9/summarize9b.py                         115
+engine9/test_pool_error.py                      16
+== engine8 (the two quoted)
+engine8/core8.py                               200
+engine8/ce8.py                                 393
+== site
+build_housinglab.py                            321
+build_housing_site.py                          263
+data_housinglab/tools/build_cells.py           130
+data_housinglab/tools/build_finds.py            31
+data_housinglab/tools/build_ledger.py           43
+data_housinglab/tools/build_loans_rent.py       13
+data_housinglab/tools/build_manifest_check.py    14
+data_housinglab/tools/build_regions.py          81
+data_housinglab/tools/build_regions_intl.py     24
+data_housinglab/tools/build_tables.py           34
+data_housinglab/tools/parse_book9.py            59
+data_housinglab/tools/review_ledger.py           7
+src_housinglab/cells_panes.py                  195
+src_housinglab/hl_cells.js                      50
+src_housinglab/hl.js                            62
+src_housinglab/legal_footer.py                  64
+== functions defined only
+book9_realestate/engine9/q_en1.py:121  u2_cols
+book9_realestate/engine9/summarize9b.py:30  _pct
+book9_web/build_housing_site.py:73  toc
+== data and results
+frozen csv 24 | results9_gcp json 5071
+== chapter scripts: 47
+ch01_real.py           90  out   28  Chapter 1, real engine: import core9
+ch01_site.py           96  out   42  Chapter 1, the results ledger: recou
+ch01_try.py           102  out   11  Chapter 1, try it yourself: stationa
+ch02_null.py           85  out   15  Chapter 2, testing the verdict metho
+ch02_real.py          108  out   34  Chapter 2, real data: descriptive re
+ch02_try.py            70  out    9  Chapter 2, try it yourself: the make
+ch03_cal.py            72  out   16  Chapter 3, calibrated critical value
+ch03_real.py          135  out   54  Chapter 3, real data: rent-yield lev
+ch03_try.py            74  out   20  Chapter 3, try it yourself: spread t
+ch04_ledger_tests.py   61  out   13  Chapter 4: put the ledger kernel q1b
+ch04_real.py           83  out   38  Chapter 4, real data: call the q1b_i
+ch04_try.py            87  out   11  Chapter 4, try it (synthetic data, n
+ch05_phi_ledger.py     51  out   16  Chapter 5: how far the assumption ab
+ch05_real.py           71  out   38  Chapter 5, real data: call q1a.c04_d
+ch05_try.py            73  out   16  Chapter 5, try it (synthetic data, n
+ch06_real.py           78  out   52  Chapter 6, real data: call q1b_ii2.b
+ch06_tax.py            57  out   28  Chapter 6: feed the same inputs to t
+ch06_try.py            79  out   12  Chapter 6, try it (synthetic data, n
+ch07_cover.py          47  out   10  ch07_cover.py: chapter 7, real data.
+ch07_real.py           75  out   25  ch07_real.py: chapter 7, real data. 
+ch07_try.py            97  out   20  ch07_try.py: chapter 7, try it (synt
+ch08_infl.py           62  out   24  ch08_infl.py - Chapter 8, real data 
+ch08_real.py           55  out   26  ch08_real.py - Chapter 8, real data 
+ch08_try.py            69  out    8  ch08_try.py - Chapter 8, try it your
+ch09_real.py           62  out   25  ch09_real.py - Chapter 9, real data:
+ch09_try.py            63  out   28  ch09_try.py - Chapter 9, try it your
+ch10_cov.py            52  out    9  Chapter 10, real data: rerun, smalle
+ch10_events.py        109  out   25  Chapter 10, real data: rewrite _sim 
+ch10_real.py           77  out   29  Chapter 10, real data: load q1b_ib.I
+ch10_try.py            98  out   26  Chapter 10, try it yourself (synthet
+ch11_long.py           49  out   38  Chapter 11, real data: how far apart
+ch11_real.py           74  out   43  Chapter 11, real data: run the K1 fa
+ch11_trace.py          95  out   34  Chapter 11, real data: rewrite _win 
+ch11_try.py            73  out   19  Chapter 11, try it yourself (synthet
+ch12_real.py          122  out   36  Chapter 12, real run: copy the site 
+ch12_try.py            64  out   31  Chapter 12, try it yourself: deposit
+ch13_real.py           95  out   27  Chapter 13, real data: import q1a.ma
+ch13_regions.py       155  out   31  Chapter 13 map values: recompute the
+ch13_try.py            96  out   19  Chapter 13, try it yourself: the K3 
+ch14_decomp.py        151  out   15  Chapter 14, decomposition: q1b_ii2._
+ch14_real.py           95  out   54  Chapter 14, real data: call the numb
+ch14_try.py           131  out   26  Chapter 14, try it yourself: the tax
+ch15_real.py          119  out   26  Chapter 15, real run: call rules_pan
+ch15_try.py            86  out   33  Chapter 15, try it yourself: check t
+ch16_real.py          152  out   59  Chapter 16, real run: manuscript -> 
+ch16_seal.py           57  out   18  Chapter 16, real run 2: compare the 
+ch16_try.py            95  out   33  Chapter 16, try it yourself: the cel

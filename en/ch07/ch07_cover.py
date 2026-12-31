@@ -24,7 +24,7 @@ print(f"regret_bound B=199: c_up = {c:.3f} (stored {rs['c_up']:.3f}),"
 print(f"  cells with bound < yardstick {int((U < fr.yard).sum())}/75"
       f" (stored {int((np.array(rs['upper']) < 0.0025).sum())}/75)")
 i = fr.cells.index("g6.5-w0.2")
-print(f"  lowest-bound cell g6.5, 20%: regret {r[i]*100:.2f}, bound"
+print(f"  checked cell g6.5, 20%: regret {r[i]*100:.2f}, bound"
       f" {U[i]*100:.2f} pp (stored {rs['upper'][i]*100:.2f})")
 
 t0 = time.time()

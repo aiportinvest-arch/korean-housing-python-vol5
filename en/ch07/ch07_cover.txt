@@ -1,6 +1,6 @@
 regret_bound B=199: c_up = 4.071 (stored 4.056), 0.1 s
   cells with bound < yardstick 0/75 (stored 0/75)
-  lowest-bound cell g6.5, 20%: regret 0.00, bound 0.54 pp (stored 0.58)
+  checked cell g6.5, 20%: regret 0.00, bound 0.54 pp (stored 0.58)
 population regret (2 long paths of 1,200,000 months): max gap / yardstick = 0.060 (stored 0.060), 8.9 s
   g 1.0: population regret 0.00 0.17 0.34 0.52 0.71
   g 4.0: population regret 0.21 0.13 0.06 0.02 0.00

@@ -25,7 +25,7 @@ print(f"regret_bound B=199: c_up = {c:.3f} (guardado {rs['c_up']:.3f}),"
 print(f"  celdas con cota < vara {int((U < fr.yard).sum())}/75"
       f" (guardado {int((np.array(rs['upper']) < 0.0025).sum())}/75)")
 i = fr.cells.index("g6.5-w0.2")
-print(f"  celda de cota más baja g6.5, 20%: pérdida {r[i]*100:.2f}, cota"
+print(f"  celda revisada g6.5, 20%: pérdida {r[i]*100:.2f}, cota"
       f" {U[i]*100:.2f} pp (guardado {rs['upper'][i]*100:.2f})")
 
 t0 = time.time()

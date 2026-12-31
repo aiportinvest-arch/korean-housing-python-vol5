@@ -19,7 +19,7 @@ r, U, c = Q.regret_bound(fr, B=199)
 print(f"regret_bound B=199: c_up = {c:.3f} (저장 {rs['c_up']:.3f}), {time.time() - t0:.1f}초")
 print(f"  상한 < 잣대 칸 {int((U < fr.yard).sum())}/75 (저장 {int((np.array(rs['upper']) < 0.0025).sum())}/75)")
 i = fr.cells.index("g6.5-w0.2")
-print(f"  가장 낮은 상한 칸 γ6.5·20%: 후회 {r[i]*100:.2f}, 상한 {U[i]*100:.2f}%p (저장 {rs['upper'][i]*100:.2f})")
+print(f"  상한 확인 칸 γ6.5·20%: 후회 {r[i]*100:.2f}, 상한 {U[i]*100:.2f}%p (저장 {rs['upper'][i]*100:.2f})")
 
 t0 = time.time()
 p0 = fr.pop_d({}, 0); p1 = fr.pop_d({}, 1)
